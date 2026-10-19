@@ -1,0 +1,30 @@
+{
+  "id": "FEAT-004",
+  "type": "docs",
+  "description": "Add metadata improvements and quick enhancements across all 14 blog articles + blog index. This includes Last updated dates, reading times, internal links, Related Tools sections, and fixing absolute links to relative paths. Shows ongoing curation.",
+  "status": "completed",
+  "steps": [
+    "Update blog/index.php: Add Last updated line to each article card showing the article's dateModified, add estimated reading time badge to each card",
+    "Update blog/what-is-json.php: Ensure visible 'Last updated: [date]' and '[X] min read' below title (should exist from FEAT-001), add 3-5 internal links to other blog posts within content, add 'Related Tools' section before footer linking to json-formatter, json-tree, fix-json. Fix More Articles links from absolute (/blog/...) to relative (how-to-format-json)",
+    "Update blog/common-json-errors.php: Ensure Last updated and reading time visible, add 3-5 internal links within content, add Related Tools section (fix-json, json-formatter, json-compare). Fix More Articles links to relative paths",
+    "Update blog/parse-json-javascript.php: Ensure Last updated and reading time visible, add 3-5 internal links, add Related Tools section. Fix More Articles links to relative paths",
+    "Update blog/how-to-format-json.php: Ensure Last updated and reading time visible, add 3-5 internal links, add Related Tools section (json-formatter, fix-json, json-compare). Fix More Articles links to relative paths",
+    "Update blog/json-vs-xml-vs-yaml.php: Ensure Last updated and reading time visible, add 3-5 internal links, add Related Tools section (xml-json, json-yaml, json-csv). Fix More Articles links to relative paths",
+    "Update remaining 9 blog articles (flatten-nested-json.php, parse-json-python.php, json-api-best-practices.php, json-schema-explained.php, understanding-base64.php, what-is-jwt.php, json-stringify-parse-explained.php, how-to-compare-json.php, json-to-csv-guide.php): For EACH file: Add Last updated date visible below title if missing, add reading time estimate if missing, ensure 3-5 internal links to other blog posts exist in content, add Related Tools section if missing, fix any absolute internal links (/blog/... or /tool) to relative paths"
+  ],
+  "acceptance_criteria": [
+    "All 14 blog articles display visible 'Last updated: [date]' below the title",
+    "All 14 blog articles display estimated reading time (e.g., '7 min read')",
+    "All 14 blog articles contain 3-5 internal links to other blog posts within the content",
+    "All 14 blog articles have a 'Related Tools' section before footer with 2-4 relevant tool links",
+    "All internal links in blog posts use relative paths (no links starting with /)",
+    "blog/index.php updated to show updated dates on article cards"
+  ],
+  "verification": [
+    "Open each blog article and visually confirm Last updated date and reading time are displayed",
+    "Search each file for href=\"/ to confirm no absolute paths remain",
+    "Verify Related Tools sections link correctly to tool pages"
+  ],
+  "blocked_reason": null,
+  "findings": "All 14 blog articles updated with metadata improvements. 9 articles (flatten-nested-json, parse-json-python, json-api-best-practices, json-schema-explained, understanding-base64, what-is-jwt, json-stringify-parse-explained, how-to-compare-json, json-to-csv-guide) received: Last updated dates with author attribution, reading time estimates, 3-5 internal links to other blog posts, Related Tools sections with 3-4 tool links each. 5 articles from FEAT-001 (what-is-json, common-json-errors, parse-json-javascript, how-to-format-json, json-vs-xml-vs-yaml) already had metadata from prior work. All absolute links (/blog/..., /) converted to relative paths (article-name, ../, ./). Fixed duplicate </html> tag in json-schema-explained.php. blog/index.php updated with 14 article cards showing Last updated dates and reading times."
+}
