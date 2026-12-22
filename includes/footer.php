@@ -17,7 +17,6 @@ if (!isset($basePath)) {
       <p>Free, fast, and private JSON tools for developers. Format, validate, convert, compare, and fix JSON — all in your browser. No data ever leaves your machine.</p>
       <div class="footer-social">
         <a href="https://github.com/faisalusf/json-suite" title="GitHub" aria-label="GitHub">🐙</a>
-        <a href="https://x.com/jsonsuite" title="Twitter / X" aria-label="Twitter">𝕏</a>
         <a href="mailto:support@jsonsuit.com" title="Email" aria-label="Email">✉</a>
       </div>
     </div>

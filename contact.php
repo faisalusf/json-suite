@@ -77,8 +77,7 @@
       <div style="padding:1.25rem">
         <h2 style="font-size:1.05rem;margin-bottom:.65rem">Other Ways to Reach Us</h2>
         <p style="font-size:.9rem;color:var(--muted);margin-bottom:.35rem">📧 Email: <a href="mailto:support@jsonsuit.com">support@jsonsuit.com</a></p>
-        <p style="font-size:.9rem;color:var(--muted);margin-bottom:.35rem">🐙 GitHub: <a href="https://github.com/faisalusf/json-suite" target="_blank" rel="noopener">json-suite</a></p>
-        <p style="font-size:.9rem;color:var(--muted)">🐦 Twitter: <a href="https://x.com/jsonsuite" target="_blank" rel="noopener">@jsonsuite</a></p>
+        <p style="font-size:.9rem;color:var(--muted)">🐙 GitHub: <a href="https://github.com/faisalusf/json-suite" target="_blank" rel="noopener">json-suite</a></p>
       </div>
     </div>
   </div>
