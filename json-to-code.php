@@ -20,10 +20,14 @@
   <meta property="og:url" content="https://jsonsuit.com/json-to-code">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JSON to Code Generator">
   <meta name="twitter:description" content="Generate Python, Go, Java, C#, Kotlin, Swift, Rust, PHP code from JSON.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JSON to Code Generator","url":"https://jsonsuit.com/json-to-code","description":"Generate typed code in 8 languages from JSON data.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jsonsuit.com/"},{"@type":"ListItem","position":2,"name":"JSON to Code","item":"https://jsonsuit.com/json-to-code"}]}</script>
   <style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}:root{--bg:#f0f2f5;--surface:#fff;--border:#d1d5db;--text:#1f2937;--muted:#4b5563;--accent:#6c5ce7;--radius:10px}html{font-size:15px}body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;display:flex;flex-direction:column;padding-top:52px}body.nav-ready{padding-top:0}html.dark,body.dark{--bg:#0f1117;--surface:#1a1d27;--border:#2a2d3a;--text:#e1e4ed;--muted:#a1a5b8}html.dark body,body.dark{background:var(--bg);color:var(--text)}.container{max-width:1280px;margin:0 auto;padding:1.5rem;flex:1;width:100%}

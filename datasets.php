@@ -20,10 +20,14 @@
   <meta property="og:url" content="https://jsonsuit.com/datasets">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Free JSON Datasets">
   <meta name="twitter:description" content="Download free JSON datasets for testing: countries, users, products, HTTP codes.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"DataCatalog","name":"JSON Suite Datasets","description":"Free, open-source JSON datasets for testing and development.","url":"https://jsonsuit.com/datasets","provider":{"@type":"Organization","name":"JSON Suite"}}</script>
   <style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}:root{--bg:#f0f2f5;--surface:#fff;--border:#d1d5db;--text:#1f2937;--muted:#4b5563;--accent:#6c5ce7;--radius:10px}html{font-size:15px}body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;display:flex;flex-direction:column;padding-top:52px}body.nav-ready{padding-top:0}html.dark,body.dark{--bg:#0f1117;--surface:#1a1d27;--border:#2a2d3a;--text:#e1e4ed;--muted:#a1a5b8}html.dark body,body.dark{background:var(--bg);color:var(--text)}.container{max-width:1280px;margin:0 auto;padding:1.5rem;flex:1;width:100%}
   .datasets-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.25rem;margin-top:2rem}

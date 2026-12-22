@@ -20,11 +20,15 @@
   <meta property="og:url" content="https://jsonsuit.com/fix-json">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/images/og-fix-json.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image:alt" content="JSON Suite - Free Online JSON Tools for Developers">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Fix Invalid JSON Online — JSON Suite">
   <meta name="twitter:description" content="Auto-repair broken JSON online for free. Fix commas, quotes, brackets instantly.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-fix-json.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Auto-Fix Invalid JSON","url":"https://jsonsuit.com/fix-json","description":"Automatically repair broken JSON by fixing missing commas, quotes, brackets, and more.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>

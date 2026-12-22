@@ -1,6 +1,10 @@
 User-agent: *
 Allow: /
 
+Disallow: /test.php
+Disallow: /test2.php
+Disallow: /send-mail.php
+
 Sitemap: https://jsonsuit.com/sitemap.xml
 
 # Content Signal Directive (for AI agents and crawlers)

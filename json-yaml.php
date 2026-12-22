@@ -20,11 +20,15 @@
   <meta property="og:url" content="https://jsonsuit.com/json-yaml">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/icons/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image:alt" content="JSON Suite - Free Online JSON Tools for Developers">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JSON ? YAML Converter - JSON Suite">
   <meta name="twitter:description" content="Convert JSON to YAML and YAML to JSON online for free. Perfect for Kubernetes and Docker configs.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/icons/og-image.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JSON to YAML & YAML to JSON Converter","url":"https://jsonsuit.com/json-yaml","description":"Convert between JSON and YAML with proper indentation and type handling.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>

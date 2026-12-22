@@ -19,11 +19,15 @@ $canonicalURL = "https://jsonsuit.com/blog/json-in-multiple-languages";
     <meta property="og:url" content="<?php echo $canonicalURL; ?>">
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://jsonsuit.com/assets/icons/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?php echo $pageTitle; ?>">
     <meta name="twitter:description" content="<?php echo $pageDescription; ?>">
+    <meta name="twitter:site" content="@jsonsuite">
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -57,8 +61,8 @@ $canonicalURL = "https://jsonsuit.com/blog/json-in-multiple-languages";
                 "url": "https://jsonsuit.com/assets/icons/icon-192.svg"
             }
         },
-        "datePublished": "2025-01-15",
-        "dateModified": "2025-01-15",
+        "datePublished": "2024-01-15",
+        "dateModified": "2024-01-15",
         "mainEntityOfPage": "<?php echo $canonicalURL; ?>"
     }
     </script>
@@ -83,7 +87,7 @@ $canonicalURL = "https://jsonsuit.com/blog/json-in-multiple-languages";
                     <div class="text-muted small">
                         <i class="bi bi-clock me-1"></i> 15 min read
                         <span class="mx-2">|</span>
-                        <i class="bi bi-calendar me-1"></i> Updated January 2025
+                        <i class="bi bi-calendar me-1"></i> Updated January 2024
                     </div>
                 </header>
 

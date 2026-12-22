@@ -20,11 +20,15 @@
   <meta property="og:url" content="https://jsonsuit.com/json-compare">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/images/og-compare.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image:alt" content="JSON Suite - Free Online JSON Tools for Developers">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JSON Compare & Diff Tool — JSON Suite">
   <meta name="twitter:description" content="Compare two JSON objects online with color-coded diff highlighting.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-compare.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JSON Compare & Diff Tool","url":"https://jsonsuit.com/json-compare","description":"Compare two JSON objects side-by-side with color-coded difference highlighting.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>

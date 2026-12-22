@@ -21,11 +21,15 @@
   <meta property="og:url" content="https://jsonsuit.com/url-encode">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="URL Encoder & Decoder Online">
   <meta name="twitter:description" content="Encode special characters for URLs or decode percent-encoded strings. Free online tool.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <!-- Schema.org -->
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"URL Encoder & Decoder","url":"https://jsonsuit.com/url-encode","description":"Free online URL encoder and decoder. Encode special characters for URLs or decode percent-encoded strings.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jsonsuit.com/"},{"@type":"ListItem","position":2,"name":"URL Encoder & Decoder","item":"https://jsonsuit.com/url-encode"}]}</script>

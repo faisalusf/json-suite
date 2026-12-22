@@ -21,11 +21,15 @@
   <meta property="og:url" content="https://jsonsuit.com/json-size">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JSON Size Analyzer - Structure & Complexity Analysis">
   <meta name="twitter:description" content="Analyze JSON size, depth, and find largest nodes. Free online tool.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <!-- Schema.org -->
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JSON Size Analyzer","url":"https://jsonsuit.com/json-size","description":"Analyze JSON size, depth, structure complexity, and find largest nodes.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"browserRequirements":"Requires a modern web browser"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jsonsuit.com/"},{"@type":"ListItem","position":2,"name":"JSON Size Analyzer","item":"https://jsonsuit.com/json-size"}]}</script>

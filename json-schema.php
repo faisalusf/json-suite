@@ -20,11 +20,15 @@
   <meta property="og:url" content="https://jsonsuit.com/json-schema">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/icons/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image:alt" content="JSON Suite - Free Online JSON Tools for Developers">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JSON Schema Generator - JSON Suite">
   <meta name="twitter:description" content="Generate JSON Schema from data instantly.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/icons/og-image.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JSON Schema Generator","url":"https://jsonsuit.com/json-schema","description":"Generate JSON Schema from data or validate JSON against a schema.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jsonsuit.com/"},{"@type":"ListItem","position":2,"name":"JSON Schema Generator","item":"https://jsonsuit.com/json-schema"}]}</script>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>

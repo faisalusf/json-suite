@@ -21,11 +21,15 @@
   <meta property="og:url" content="https://jsonsuit.com/json-escape">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JSON Escape & Unescape - Stringify JSON">
   <meta name="twitter:description" content="Escape JSON for strings or unescape stringified JSON. Free online tool.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <!-- Schema.org -->
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JSON Escape & Unescape","url":"https://jsonsuit.com/json-escape","description":"Escape JSON for embedding in strings or unescape stringified JSON back to readable format.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"browserRequirements":"Requires a modern web browser"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jsonsuit.com/"},{"@type":"ListItem","position":2,"name":"JSON Escape & Unescape","item":"https://jsonsuit.com/json-escape"}]}</script>

@@ -21,12 +21,16 @@
   <meta property="og:url" content="https://jsonsuit.com/json-formatter">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/images/og-formatter.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image:alt" content="JSON Suite - Free Online JSON Tools for Developers">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Online JSON Formatter & Validator — JSON Suite">
   <meta name="twitter:description" content="Pretty-print, minify, and validate JSON online for free. Syntax highlighting and error detection.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-formatter.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <!-- Preconnect -->
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">

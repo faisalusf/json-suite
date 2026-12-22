@@ -20,11 +20,15 @@
   <meta property="og:url" content="https://jsonsuit.com/json-to-excel">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/icons/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image:alt" content="JSON Suite - Free Online JSON Tools for Developers">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JSON to Excel Converter - JSON Suite">
   <meta name="twitter:description" content="Convert JSON to downloadable .xlsx Excel files online for free.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/icons/og-image.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="preconnect" href="https://cdn.sheetjs.com" crossorigin>
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">

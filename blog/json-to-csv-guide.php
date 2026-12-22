@@ -19,10 +19,14 @@
   <meta property="og:url" content="https://jsonsuit.com/blog/json-to-csv-guide">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/icons/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JSON to CSV Conversion Guide">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/icons/og-image.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Convert JSON to CSV for Excel","author":{"@type":"Person","name":"JSON Suite Team","url":"https://jsonsuit.com/about"},"publisher":{"@type":"Organization","name":"JSON Suite","url":"https://jsonsuit.com","logo":{"@type":"ImageObject","url":"https://jsonsuit.com/assets/icons/icon-512.svg"}},"datePublished":"2025-05-23","dateModified":"2026-09-07","description":"Step-by-step guide to converting JSON data to CSV for use in Excel."}</script>
+  <meta name="twitter:site" content="@jsonsuite">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Convert JSON to CSV for Excel","author":{"@type":"Person","name":"JSON Suite Team","url":"https://jsonsuit.com/about"},"publisher":{"@type":"Organization","name":"JSON Suite","url":"https://jsonsuit.com","logo":{"@type":"ImageObject","url":"https://jsonsuit.com/assets/icons/icon-512.svg"}},"datePublished":"2024-05-23","dateModified":"2024-09-07","description":"Step-by-step guide to converting JSON data to CSV for use in Excel."}</script>
   <style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}:root{--bg:#f0f2f5;--surface:#fff;--border:#d1d5db;--text:#1f2937;--muted:#4b5563;--accent:#6c5ce7;--radius:10px}html{font-size:15px}body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;display:flex;flex-direction:column;padding-top:52px}body.nav-ready{padding-top:0}html.dark,body.dark{--bg:#0f1117;--surface:#1a1d27;--border:#2a2d3a;--text:#e1e4ed;--muted:#a1a5b8}html.dark body,body.dark{background:var(--bg);color:var(--text)}.navbar{background:var(--surface);border-bottom:1px solid var(--border);padding:0 1.5rem;display:flex;align-items:center;gap:1rem;position:sticky;top:0;z-index:100;min-height:52px}.container{max-width:1280px;margin:0 auto;padding:1.5rem;flex:1;width:100%}</style>
   <link rel="stylesheet" href="../assets/css/style.css?v=30" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="../assets/css/style.css?v=30"></noscript>
@@ -39,7 +43,7 @@
     <div style="margin-top:1rem"><a href="../" style="font-size:.82rem">← Home</a> · <a href="./" style="font-size:.82rem">Blog</a></div>
     <article style="margin-top:1.5rem">
       <h1 style="font-size:1.75rem;margin-bottom:.5rem">How to Convert JSON to CSV for Excel</h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:2rem">Published: May 23, 2025 · Last updated: September 7, 2026 · 5 min read · By <a href="../about" style="color:var(--accent)">JSON Suite Team</a></p>
+      <p style="color:var(--muted);font-size:.85rem;margin-bottom:2rem">Published: May 23, 2024 · Last updated: September 7, 2024 · 5 min read · By <a href="../about" style="color:var(--accent)">JSON Suite Team</a></p>
 
       <div style="color:var(--muted);font-size:.95rem;line-height:1.9">
         <p>You have JSON data from an API and need to open it in Excel or Google Sheets. JSON's nested structure doesn't directly translate to rows and columns — so you need a conversion step. This guide shows you exactly how to do it. Not familiar with JSON? Check out our guide on <a href="what-is-json">what JSON is</a> first.</p>

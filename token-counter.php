@@ -21,11 +21,15 @@
   <meta property="og:url" content="https://jsonsuit.com/token-counter">
   <meta property="og:site_name" content="JSON Suite">
   <meta property="og:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="LLM Token Counter - Count GPT-4, Claude, Gemini Tokens">
   <meta name="twitter:description" content="Count tokens and calculate API costs for popular LLMs. Free online tool.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-home.png">
+  <meta name="twitter:site" content="@jsonsuite">
   <!-- Schema.org -->
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"LLM Token Counter","url":"https://jsonsuit.com/token-counter","description":"Count tokens for GPT-4, Claude, Gemini and other LLMs with cost estimation.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"browserRequirements":"Requires a modern web browser"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jsonsuit.com/"},{"@type":"ListItem","position":2,"name":"Token Counter","item":"https://jsonsuit.com/token-counter"}]}</script>
