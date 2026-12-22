@@ -45,7 +45,7 @@
 
     <div class="panel">
       <div style="padding:1.5rem">
-        <form id="contactForm" action="https://formspree.io/f/xojyllrp" method="POST">
+        <form id="contactForm" action="/send-mail.php" method="POST">
           <div style="margin-bottom:1rem">
             <label style="display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem;color:var(--text)">Name</label>
             <input type="text" name="name" id="name" required style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none" placeholder="Your name">
@@ -67,8 +67,6 @@
             <label style="display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem;color:var(--text)">Message</label>
             <textarea name="message" id="message" required rows="5" style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none;resize:vertical;font-family:inherit" placeholder="Describe your issue or suggestion..."></textarea>
           </div>
-          <input type="hidden" name="_subject" value="New Contact Form Submission - JSON Suite">
-          <input type="hidden" name="_next" value="https://jsonsuit.com/contact?success=true">
           <button type="submit" class="btn btn-primary" style="padding:.6rem 1.5rem">📨 Send Message</button>
         </form>
         <div id="formStatus" class="status" style="margin-top:.75rem"></div>
@@ -88,10 +86,22 @@
 
   <script defer src="assets/js/layout.js?v=30"></script>
   <script>
-    // Show success message if redirected back after form submission
-    if (window.location.search.includes('success=true')) {
-      document.getElementById('formStatus').className = 'status ok';
-      document.getElementById('formStatus').textContent = '✓ Thank you! Your message has been sent.';
+    // Show success/error message based on URL params
+    const params = new URLSearchParams(window.location.search);
+    const status = document.getElementById('formStatus');
+    
+    if (params.get('success') === 'true') {
+      status.className = 'status ok';
+      status.textContent = '✓ Thank you! Your message has been sent.';
+      history.replaceState(null, '', '/contact');
+    } else if (params.get('error')) {
+      status.className = 'status error';
+      const errors = {
+        'missing': '✗ Please fill in all required fields.',
+        'email': '✗ Please enter a valid email address.',
+        'send': '✗ Failed to send message. Please email us directly at support@jsonsuit.com'
+      };
+      status.textContent = errors[params.get('error')] || '✗ Something went wrong. Please try again.';
       history.replaceState(null, '', '/contact');
     }
   </script>
