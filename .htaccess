@@ -42,7 +42,9 @@ AddType text/plain .txt
   RewriteRule ^ /%1 [R=301,L]
 
   # Redirect /page.php to /page (301 permanent)
+  # Exception: Don't redirect send-mail.php (form action target)
   RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+  RewriteCond %{REQUEST_URI} !^/send-mail\.php$ [NC]
   RewriteRule ^ /%1 [R=301,L]
 
   # Internally serve /page as /page.php (without changing URL)
