@@ -45,7 +45,7 @@
 
     <div class="panel">
       <div style="padding:1.5rem">
-        <form id="contactForm" action="/send-mail.php" method="POST">
+        <form id="contactForm" action="send-mail.php" method="POST">
           <div style="margin-bottom:1rem">
             <label style="display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem;color:var(--text)">Name</label>
             <input type="text" name="name" id="name" required style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none" placeholder="Your name">
