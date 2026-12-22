@@ -1,0 +1,22 @@
+[
+  {"code": 100, "message": "Continue", "category": "Informational", "description": "The server has received the request headers"},
+  {"code": 101, "message": "Switching Protocols", "category": "Informational", "description": "The server is switching protocols"},
+  {"code": 200, "message": "OK", "category": "Success", "description": "The request has succeeded"},
+  {"code": 201, "message": "Created", "category": "Success", "description": "The request has been fulfilled and a new resource created"},
+  {"code": 204, "message": "No Content", "category": "Success", "description": "The request succeeded but returns no content"},
+  {"code": 301, "message": "Moved Permanently", "category": "Redirection", "description": "The resource has been permanently moved"},
+  {"code": 302, "message": "Found", "category": "Redirection", "description": "The resource temporarily resides at a different URI"},
+  {"code": 304, "message": "Not Modified", "category": "Redirection", "description": "The resource has not been modified since last request"},
+  {"code": 400, "message": "Bad Request", "category": "Client Error", "description": "The server cannot process the request due to client error"},
+  {"code": 401, "message": "Unauthorized", "category": "Client Error", "description": "Authentication is required and has failed or not been provided"},
+  {"code": 403, "message": "Forbidden", "category": "Client Error", "description": "The server refuses to authorize the request"},
+  {"code": 404, "message": "Not Found", "category": "Client Error", "description": "The requested resource could not be found"},
+  {"code": 405, "message": "Method Not Allowed", "category": "Client Error", "description": "The request method is not supported"},
+  {"code": 409, "message": "Conflict", "category": "Client Error", "description": "The request conflicts with the current state"},
+  {"code": 422, "message": "Unprocessable Entity", "category": "Client Error", "description": "The request was well-formed but semantically incorrect"},
+  {"code": 429, "message": "Too Many Requests", "category": "Client Error", "description": "The user has sent too many requests"},
+  {"code": 500, "message": "Internal Server Error", "category": "Server Error", "description": "The server encountered an unexpected condition"},
+  {"code": 502, "message": "Bad Gateway", "category": "Server Error", "description": "The server received an invalid response from upstream"},
+  {"code": 503, "message": "Service Unavailable", "category": "Server Error", "description": "The server is currently unable to handle the request"},
+  {"code": "504", "message": "Gateway Timeout", "category": "Server Error", "description": "The server did not receive a timely response from upstream"}
+]

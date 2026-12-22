@@ -1,3 +1,13 @@
+<?php
+// Cache control - prevent stale responses
+header('Cache-Control: no-cache, must-revalidate');
+header('X-Agent-Ready: jsonsuit-v2');
+
+// RFC 8288 Link headers for agent discovery
+header('Link: </llms.txt>; rel="describedby"; type="text/plain"; title="LLM-friendly site summary"', false);
+header('Link: </index.md>; rel="alternate"; type="text/markdown"; title="Markdown version"', false);
+header('Link: </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"; title="MCP Server Card"', false);
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -25,12 +35,17 @@
   <meta name="robots" content="index, follow">
   <meta name="author" content="JSON Suite">
   <meta name="ahrefs-site-verification" content="dd19a2bfa55dba16d2b232942270970efe8b458227ea0c0efba1ecd3a39bf39c">
+  <meta name="google-site-verification" content="sFiPhoEOeRRlIrrNFRYqI8suTw6piuoGfvI9Sxk1z6s">
   <title>JSON Suite - Free JSON Formatter, Validator & Converter</title>
   <meta name="description" content="Free JSON tools for developers. Format, validate, compare, fix and convert JSON. Runs 100% in your browser. No data sent to any server.">
   <meta name="keywords" content="json formatter, json validator, json to csv, csv to json, json compare, json diff, json to excel, json to xml, json to yaml, fix json, json tree viewer, online json tools, json suite">
   <link rel="canonical" href="https://jsonsuit.com/">
   <link rel="alternate" hreflang="en" href="https://jsonsuit.com/">
   <link rel="alternate" hreflang="x-default" href="https://jsonsuit.com/">
+  <!-- Agent discovery links -->
+  <link rel="alternate" type="text/markdown" href="/index.md" title="Markdown version">
+  <link rel="describedby" type="text/plain" href="/llms.txt" title="LLM-friendly site summary">
+  <link rel="service-desc" type="application/json" href="/.well-known/mcp/server-card.json" title="MCP Server Card">
   <meta property="og:type" content="website">
   <meta property="og:title" content="JSON Suite - Free Online JSON Formatter, Validator, Converter & Compare">
   <meta property="og:description" content="Free online JSON tools for developers. Format, validate, compare, fix, and convert JSON. 100% browser-based, zero data collection.">
@@ -43,18 +58,20 @@
   <meta name="twitter:description" content="Format, validate, compare, fix, and convert JSON online for free. 100% private.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/images/og-home.png">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"JSON Suite","url":"https://jsonsuit.com/","description":"Free online JSON tools for developers. Format, validate, compare, fix, and convert JSON."}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"JSON Suite","url":"https://jsonsuit.com","logo":{"@type":"ImageObject","url":"https://jsonsuit.com/assets/icons/icon-512.svg","width":512,"height":512},"sameAs":["https://github.com/nicholasxjy/json-suite","https://x.com/jsonsuite"],"description":"Free online JSON tools for developers. Format, validate, compare, fix, and convert JSON with 100% browser-based processing."}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"JSON Suite - Free JSON Formatter, Validator & Converter","description":"Free JSON tools for developers. Format, validate, compare, fix and convert JSON. Runs 100% in your browser.","url":"https://jsonsuit.com/","datePublished":"2025-01-15","dateModified":"2026-09-07","publisher":{"@type":"Organization","name":"JSON Suite","url":"https://jsonsuit.com"},"inLanguage":"en"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"JSON Suite","url":"https://jsonsuit.com","logo":{"@type":"ImageObject","url":"https://jsonsuit.com/assets/icons/icon-512.svg","width":512,"height":512},"sameAs":["https://github.com/faisalusf","https://x.com/jsonsuite"],"description":"Free online JSON tools for developers. Format, validate, compare, fix, and convert JSON with 100% browser-based processing.","email":"support@jsonsuit.com","contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"support@jsonsuit.com","url":"https://jsonsuit.com/contact","availableLanguage":"English","areaServed":"Worldwide"}],"areaServed":"Worldwide","foundingDate":"2024","slogan":"Free, fast, and private JSON tools for developers"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"JSON Suite - Free JSON Formatter, Validator & Converter","description":"Free JSON tools for developers. Format, validate, compare, fix and convert JSON. Runs 100% in your browser.","url":"https://jsonsuit.com/","datePublished":"2025-01-15","dateModified":"2025-01-15","publisher":{"@type":"Organization","name":"JSON Suite","url":"https://jsonsuit.com"},"inLanguage":"en"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"JSON Suite Tools","itemListElement":[{"@type":"ListItem","position":1,"name":"JSON Formatter & Validator","url":"https://jsonsuit.com/json-formatter"},{"@type":"ListItem","position":2,"name":"JSON Compare & Diff","url":"https://jsonsuit.com/json-compare"},{"@type":"ListItem","position":3,"name":"Auto-Fix Invalid JSON","url":"https://jsonsuit.com/fix-json"},{"@type":"ListItem","position":4,"name":"JSON Tree Viewer","url":"https://jsonsuit.com/json-tree"},{"@type":"ListItem","position":5,"name":"JSON to CSV Converter","url":"https://jsonsuit.com/json-csv"},{"@type":"ListItem","position":6,"name":"JSON to XML Converter","url":"https://jsonsuit.com/xml-json"},{"@type":"ListItem","position":7,"name":"JSON to Excel Converter","url":"https://jsonsuit.com/json-to-excel"},{"@type":"ListItem","position":8,"name":"JSON to YAML Converter","url":"https://jsonsuit.com/json-yaml"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is JSON Suite really free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes, JSON Suite is completely free with no hidden costs, premium tiers, or usage limits. All tools work without registration or sign-up. We sustain the service through non-intrusive advertising."}},{"@type":"Question","name":"Is my JSON data safe and private?","acceptedAnswer":{"@type":"Answer","text":"Your data never leaves your browser. All processing happens client-side using JavaScript - we don't have servers that receive, store, or transmit your JSON. This makes JSON Suite safe for sensitive data like API keys, authentication tokens, and private configurations."}},{"@type":"Question","name":"What is the maximum JSON file size I can process?","acceptedAnswer":{"@type":"Answer","text":"Most tools handle JSON files up to 10MB comfortably. Performance depends on your browser and device resources. For very large files exceeding this limit, we recommend processing in chunks or using command-line tools like jq."}},{"@type":"Question","name":"Does JSON Suite work offline without internet?","acceptedAnswer":{"@type":"Answer","text":"Yes, JSON Suite is a Progressive Web App (PWA). After your first visit, all tools are cached locally and work without an internet connection. You can also install it as a standalone app on desktop or mobile devices."}},{"@type":"Question","name":"How do I format JSON online?","acceptedAnswer":{"@type":"Answer","text":"Paste your JSON into our JSON Formatter, and it will instantly pretty-print it with proper indentation and syntax highlighting. You can also minify, validate, and download the result - all in one tool."}},{"@type":"Question","name":"Can I fix invalid or broken JSON automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes, our Auto-Fix JSON tool repairs common syntax errors including missing commas, single quotes, trailing commas, and unquoted keys. It can convert JavaScript objects to valid JSON automatically."}},{"@type":"Question","name":"How do I convert JSON to CSV or Excel?","acceptedAnswer":{"@type":"Answer","text":"Use our JSON to CSV converter or JSON to Excel converter. Paste your JSON array, preview the table, and download as CSV or XLSX. Nested objects are automatically flattened into columns."}}]}</script>
   <style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}:root{--bg:#f7f8fc;--surface:#fff;--border:#e5e7eb;--text:#1a1a2e;--muted:#4b5563;--accent:#6366f1;--radius:16px;--radius-sm:10px;--gradient:linear-gradient(135deg,#6366f1 0%,#8b5cf6 50%,#a855f7 100%);--accent-light:#eef2ff}html{font-size:15px;overscroll-behavior:none}@font-face{font-family:'Inter-Fallback';src:local('Arial');ascent-override:90%;descent-override:22%;line-gap-override:0%;size-adjust:107%}body{font-family:'Inter','Inter-Fallback',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;display:flex;flex-direction:column}html.dark,body.dark{--bg:#0a0b0f;--surface:#13151c;--border:#1e2028;--text:#e8eaed;--muted:#9ca3af;--accent-light:rgba(99,102,241,.15)}html.dark body,body.dark{background:var(--bg);color:var(--text)}.navbar{background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;gap:1.5rem;position:sticky;top:0;z-index:100;min-height:60px;flex-wrap:wrap}html.dark .navbar,body.dark .navbar{background:rgba(19,21,28,.9)}.navbar .logo{font-size:1.35rem;font-weight:800;color:var(--text);text-decoration:none;padding:1rem 0;letter-spacing:-.03em;display:flex;align-items:center;gap:.5rem}.navbar .logo span{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.nav-links{display:flex;gap:4px;flex-wrap:wrap;align-items:center}.nav-links a{padding:.6rem 1rem;border-radius:var(--radius-sm);font-size:.875rem;font-weight:500;color:var(--muted);text-decoration:none;transition:all .2s}.nav-links a:hover{background:var(--accent-light);color:var(--accent)}.nav-links a.active{background:var(--gradient);color:#fff}.theme-toggle{margin-left:auto;background:var(--surface);border:2px solid var(--border);color:var(--muted);padding:.5rem .85rem;border-radius:var(--radius-sm);cursor:pointer;font-size:.85rem;font-weight:600}.theme-toggle:hover{border-color:var(--accent);color:var(--accent)}.mobile-menu{display:none}@media(max-width:768px){.nav-links{display:none}.mobile-menu{display:block}}.container{max-width:1200px;margin:0 auto;padding:2rem;flex:1;width:100%}.hero{text-align:center;padding:4rem 1.5rem 3rem;background:linear-gradient(180deg,rgba(99,102,241,.03) 0%,transparent 100%)}.hero h1{font-size:2.75rem;font-weight:800;margin-bottom:.75rem;letter-spacing:-.04em;line-height:1.15}.hero h1 span{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.hero p{color:var(--muted);max-width:560px;margin:0 auto 1rem;font-size:1.15rem;line-height:1.6}.category-tabs{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin:2rem 0 1.5rem;padding:0 1rem}.category-tab{padding:.6rem 1.25rem;border-radius:var(--radius);font-size:.9rem;font-weight:600;cursor:pointer;background:var(--surface);border:2px solid var(--border);color:var(--muted);transition:all .25s}.category-tab:hover{border-color:var(--accent);color:var(--accent)}.category-tab.active{background:var(--gradient);color:#fff;border-color:transparent;box-shadow:0 4px 12px rgba(99,102,241,.3)}@media(max-width:768px){.hero h1{font-size:2rem}.hero p{font-size:1rem}}</style>
-  <link rel="preload" href="assets/css/style.css?v=28" as="style">
+  <link rel="preload" href="assets/css/style.css?v=30" as="style">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="assets/icons/icon-192.svg">
-  <link rel="stylesheet" href="assets/css/style.css?v=28">
+  <link rel="stylesheet" href="assets/css/style.css?v=30">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=optional">
+  <!-- WebMCP: Register tools for AI agents on page load -->
+  <script src="assets/js/webmcp.js?v=3"></script>
 </head>
 <body class="nav-ready">
   <noscript>
@@ -65,6 +82,36 @@
   </noscript>
 
   <?php $activePage = 'home'; include 'includes/navbar.php'; ?>
+
+  <!-- WebMCP Tool Annotations (hidden forms for agent discovery) -->
+  <div id="webmcp-tools" style="display:none" aria-hidden="true">
+    <form toolname="format_json" tooldescription="Format and validate JSON with pretty-printing and syntax highlighting">
+      <textarea name="json" description="JSON string to format"></textarea>
+      <input type="number" name="indent" value="2" description="Spaces for indentation">
+    </form>
+    <form toolname="validate_json" tooldescription="Validate JSON syntax and report errors with line numbers">
+      <textarea name="json" description="JSON string to validate"></textarea>
+    </form>
+    <form toolname="fix_json" tooldescription="Automatically repair broken JSON - fixes missing commas, quotes, brackets, unquoted keys">
+      <textarea name="json" description="Broken JSON to fix"></textarea>
+    </form>
+    <form toolname="compare_json" tooldescription="Compare two JSON objects and show differences">
+      <textarea name="json1" description="First JSON"></textarea>
+      <textarea name="json2" description="Second JSON"></textarea>
+    </form>
+    <form toolname="json_to_csv" tooldescription="Convert JSON array to CSV format with nested object flattening">
+      <textarea name="json" description="JSON array to convert"></textarea>
+    </form>
+    <form toolname="base64_encode" tooldescription="Encode text to Base64">
+      <textarea name="text" description="Text to encode"></textarea>
+    </form>
+    <form toolname="base64_decode" tooldescription="Decode Base64 to text">
+      <textarea name="base64" description="Base64 to decode"></textarea>
+    </form>
+    <form toolname="decode_jwt" tooldescription="Decode JWT token and extract header, payload, expiry">
+      <input type="text" name="token" description="JWT token to decode">
+    </form>
+  </div>
 
   <div class="container" id="main-content" role="main">
     <!-- Hero Section -->
@@ -79,6 +126,7 @@
       <button class="category-tab" data-category="format">Format</button>
       <button class="category-tab" data-category="convert">Convert</button>
       <button class="category-tab" data-category="developer">Developer</button>
+      <button class="category-tab" data-category="ai">AI Tools</button>
     </div>
 
     <!-- Tools Grid -->
@@ -186,6 +234,17 @@
         </div>
       </a>
 
+      <!-- JSON Grammar -->
+      <a href="json-grammar" class="panel tool-card" data-category="developer">
+        <div class="panel-header">Learn</div>
+        <div class="card-content">
+          <span class="card-icon">🚂</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>Grammar & Syntax Diagrams</h2>
+          <p>Interactive railroad diagrams visualizing JSON grammar. See parsing in action.</p>
+        </div>
+      </a>
+
       <!-- JWT Decoder -->
       <a href="jwt-decoder" class="panel tool-card" data-category="developer">
         <div class="panel-header">Security</div>
@@ -217,14 +276,134 @@
         </div>
       </a>
 
+      <!-- JSON Sorter -->
+      <a href="json-sorter" class="panel tool-card" data-category="format">
+        <div class="panel-header">Organize</div>
+        <div class="card-content">
+          <span class="card-icon">🔤</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>JSON Sorter</h2>
+          <p>Sort JSON object keys alphabetically (A-Z or Z-A) with recursive nested object support.</p>
+        </div>
+      </a>
+
+      <!-- JSON Escape -->
+      <a href="json-escape" class="panel tool-card" data-category="developer">
+        <div class="panel-header">Encode</div>
+        <div class="card-content">
+          <span class="card-icon">🔐</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>JSON Escape & Stringify</h2>
+          <p>Escape JSON for embedding in strings, or unescape stringified JSON back to readable format.</p>
+        </div>
+      </a>
+
+      <!-- JSON Search -->
+      <a href="json-search" class="panel tool-card" data-category="format">
+        <div class="panel-header">Find</div>
+        <div class="card-content">
+          <span class="card-icon">🔎</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>JSON Search</h2>
+          <p>Search for keys and values anywhere in JSON with full-text search and JSONPath display.</p>
+        </div>
+      </a>
+
+      <!-- JSON Flatten -->
+      <a href="json-flatten" class="panel tool-card" data-category="convert">
+        <div class="panel-header">Transform</div>
+        <div class="card-content">
+          <span class="card-icon">📋</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>JSON Flatten/Unflatten</h2>
+          <p>Convert nested JSON to flat dot notation, or unflatten back to nested structure.</p>
+        </div>
+      </a>
+
+      <!-- JSONC to JSON -->
+      <a href="jsonc-to-json" class="panel tool-card" data-category="convert">
+        <div class="panel-header">Convert</div>
+        <div class="card-content">
+          <span class="card-icon">📝</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>JSONC → JSON</h2>
+          <p>Strip comments and trailing commas from JSONC, JSON5, and config files.</p>
+        </div>
+      </a>
+
+      <!-- JSON to Code -->
+      <a href="json-to-code" class="panel tool-card" data-category="developer">
+        <div class="panel-header">Code Gen</div>
+        <div class="card-content">
+          <span class="card-icon">💻</span>
+          <span class="card-badge hot">🔥 Hot</span>
+          <h2>JSON → Code (8 Languages)</h2>
+          <p>Generate Python, Go, Java, C#, Kotlin, Swift, Rust, PHP code from JSON.</p>
+        </div>
+      </a>
+
+      <!-- JSON Size Analyzer -->
+      <a href="json-size" class="panel tool-card" data-category="developer">
+        <div class="panel-header">Analyze</div>
+        <div class="card-content">
+          <span class="card-icon">📊</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>JSON Size Analyzer</h2>
+          <p>Analyze JSON size, depth, structure complexity, and find the largest nodes.</p>
+        </div>
+      </a>
+
+      <!-- Token Counter -->
+      <a href="token-counter" class="panel tool-card" data-category="ai">
+        <div class="panel-header">AI Tools</div>
+        <div class="card-content">
+          <span class="card-icon">🔢</span>
+          <span class="card-badge hot">🔥 Hot</span>
+          <h2>LLM Token Counter</h2>
+          <p>Estimate tokens and calculate API costs for GPT-4, Claude, Gemini, and other LLMs.</p>
+        </div>
+      </a>
+
       <!-- Bulk Convert -->
       <a href="bulk-convert" class="panel tool-card" data-category="convert">
         <div class="panel-header">Batch</div>
         <div class="card-content">
           <span class="card-icon">📁</span>
-          <span class="card-badge new">✨ New</span>
           <h2>Bulk Convert</h2>
           <p>Upload multiple JSON files and convert them all at once. Download as ZIP.</p>
+        </div>
+      </a>
+
+      <!-- URL Encode/Decode -->
+      <a href="url-encode" class="panel tool-card" data-category="developer">
+        <div class="panel-header">Encoding</div>
+        <div class="card-content">
+          <span class="card-icon">🔗</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>URL Encode/Decode</h2>
+          <p>Encode special characters for URLs or decode percent-encoded strings instantly.</p>
+        </div>
+      </a>
+
+      <!-- JSON5 Formatter -->
+      <a href="json5" class="panel tool-card" data-category="format">
+        <div class="panel-header">Format</div>
+        <div class="card-content">
+          <span class="card-icon">📄</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>JSON5 Formatter</h2>
+          <p>Format and convert JSON5 to standard JSON. Supports comments, trailing commas, unquoted keys.</p>
+        </div>
+      </a>
+
+      <!-- Free Datasets -->
+      <a href="datasets" class="panel tool-card" data-category="developer">
+        <div class="panel-header">Data</div>
+        <div class="card-content">
+          <span class="card-icon">📦</span>
+          <span class="card-badge new">✨ New</span>
+          <h2>Free JSON Datasets</h2>
+          <p>Download sample datasets: countries, currencies, users, products, and more.</p>
         </div>
       </a>
     </div>
@@ -401,7 +580,7 @@
 
   <?php include 'includes/footer.php'; ?>
 
-  <script defer src="assets/js/layout.js?v=28"></script>
+  <script defer src="assets/js/layout.js?v=30"></script>
   <script>
     // Category filter
     document.querySelectorAll('.category-tab').forEach(tab => {
@@ -445,5 +624,7 @@
       });
     }
   </script>
+  <!-- WebMCP: Register tools for AI agents -->
+  <script src="assets/js/webmcp.js" defer></script>
 </body>
 </html>

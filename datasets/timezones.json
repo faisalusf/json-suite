@@ -1,0 +1,17 @@
+[
+  {"id": "America/New_York", "name": "Eastern Time", "abbreviation": "ET", "utcOffset": "-05:00", "dstOffset": "-04:00", "hasDST": true},
+  {"id": "America/Chicago", "name": "Central Time", "abbreviation": "CT", "utcOffset": "-06:00", "dstOffset": "-05:00", "hasDST": true},
+  {"id": "America/Denver", "name": "Mountain Time", "abbreviation": "MT", "utcOffset": "-07:00", "dstOffset": "-06:00", "hasDST": true},
+  {"id": "America/Los_Angeles", "name": "Pacific Time", "abbreviation": "PT", "utcOffset": "-08:00", "dstOffset": "-07:00", "hasDST": true},
+  {"id": "Europe/London", "name": "Greenwich Mean Time", "abbreviation": "GMT", "utcOffset": "+00:00", "dstOffset": "+01:00", "hasDST": true},
+  {"id": "Europe/Paris", "name": "Central European Time", "abbreviation": "CET", "utcOffset": "+01:00", "dstOffset": "+02:00", "hasDST": true},
+  {"id": "Europe/Berlin", "name": "Central European Time", "abbreviation": "CET", "utcOffset": "+01:00", "dstOffset": "+02:00", "hasDST": true},
+  {"id": "Asia/Tokyo", "name": "Japan Standard Time", "abbreviation": "JST", "utcOffset": "+09:00", "dstOffset": "+09:00", "hasDST": false},
+  {"id": "Asia/Shanghai", "name": "China Standard Time", "abbreviation": "CST", "utcOffset": "+08:00", "dstOffset": "+08:00", "hasDST": false},
+  {"id": "Asia/Singapore", "name": "Singapore Time", "abbreviation": "SGT", "utcOffset": "+08:00", "dstOffset": "+08:00", "hasDST": false},
+  {"id": "Asia/Dubai", "name": "Gulf Standard Time", "abbreviation": "GST", "utcOffset": "+04:00", "dstOffset": "+04:00", "hasDST": false},
+  {"id": "Asia/Kolkata", "name": "India Standard Time", "abbreviation": "IST", "utcOffset": "+05:30", "dstOffset": "+05:30", "hasDST": false},
+  {"id": "Australia/Sydney", "name": "Australian Eastern Time", "abbreviation": "AET", "utcOffset": "+10:00", "dstOffset": "+11:00", "hasDST": true},
+  {"id": "Pacific/Auckland", "name": "New Zealand Time", "abbreviation": "NZT", "utcOffset": "+12:00", "dstOffset": "+13:00", "hasDST": true},
+  {"id": "America/Sao_Paulo", "name": "Brasília Time", "abbreviation": "BRT", "utcOffset": "-03:00", "dstOffset": "-03:00", "hasDST": false}
+]

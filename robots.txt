@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jsonsuit.com/sitemap.xml
+
+# Content Signal Directive (for AI agents and crawlers)
+# search=yes: Content may be indexed for search results
+# ai-train=no: Content should not be used to train AI models
+# ai-assist=yes: Content may be used for AI-assisted answers and summaries
+Content-Signal: search=yes, ai-train=no, ai-assist=yes
+
+# All tools run client-side. No server-side processing.
+# For LLM/AI agents, see /llms.txt for a structured summary of this site.

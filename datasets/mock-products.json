@@ -1,0 +1,12 @@
+[
+  {"id": "prod-001", "name": "Wireless Keyboard", "sku": "KB-WL-001", "price": 79.99, "currency": "USD", "inStock": true, "quantity": 150, "category": "Electronics", "rating": 4.5, "tags": ["wireless", "keyboard", "ergonomic"]},
+  {"id": "prod-002", "name": "USB-C Hub", "sku": "HUB-USB-C", "price": 49.99, "currency": "USD", "inStock": true, "quantity": 230, "category": "Electronics", "rating": 4.7, "tags": ["usb-c", "hub", "adapter"]},
+  {"id": "prod-003", "name": "Mechanical Mouse", "sku": "MS-MECH-01", "price": 59.99, "currency": "USD", "inStock": false, "quantity": 0, "category": "Electronics", "rating": 4.3, "tags": ["mouse", "gaming", "mechanical"]},
+  {"id": "prod-004", "name": "4K Monitor 27\"", "sku": "MON-4K-27", "price": 399.99, "currency": "USD", "inStock": true, "quantity": 45, "category": "Electronics", "rating": 4.8, "tags": ["monitor", "4k", "display"]},
+  {"id": "prod-005", "name": "Laptop Stand", "sku": "STAND-LP-01", "price": 34.99, "currency": "USD", "inStock": true, "quantity": 320, "category": "Accessories", "rating": 4.6, "tags": ["stand", "laptop", "ergonomic"]},
+  {"id": "prod-006", "name": "Noise Cancelling Headphones", "sku": "HP-NC-PRO", "price": 249.99, "currency": "USD", "inStock": true, "quantity": 78, "category": "Audio", "rating": 4.9, "tags": ["headphones", "noise-cancelling", "wireless"]},
+  {"id": "prod-007", "name": "Webcam HD 1080p", "sku": "WC-HD-1080", "price": 89.99, "currency": "USD", "inStock": true, "quantity": 112, "category": "Electronics", "rating": 4.4, "tags": ["webcam", "hd", "streaming"]},
+  {"id": "prod-008", "name": "USB Microphone", "sku": "MIC-USB-01", "price": 129.99, "currency": "USD", "inStock": true, "quantity": 67, "category": "Audio", "rating": 4.7, "tags": ["microphone", "usb", "podcast"]},
+  {"id": "prod-009", "name": "Desk Lamp LED", "sku": "LAMP-LED-01", "price": 44.99, "currency": "USD", "inStock": true, "quantity": 189, "category": "Home Office", "rating": 4.5, "tags": ["lamp", "led", "desk"]},
+  {"id": "prod-010", "name": "Ergonomic Chair", "sku": "CHAIR-ERG-01", "price": 549.99, "currency": "USD", "inStock": false, "quantity": 0, "category": "Furniture", "rating": 4.8, "tags": ["chair", "ergonomic", "office"]}
+]

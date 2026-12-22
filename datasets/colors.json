@@ -1,0 +1,22 @@
+[
+  {"name": "Red", "hex": "#FF0000", "rgb": {"r": 255, "g": 0, "b": 0}, "category": "primary"},
+  {"name": "Green", "hex": "#00FF00", "rgb": {"r": 0, "g": 255, "b": 0}, "category": "primary"},
+  {"name": "Blue", "hex": "#0000FF", "rgb": {"r": 0, "g": 0, "b": 255}, "category": "primary"},
+  {"name": "Yellow", "hex": "#FFFF00", "rgb": {"r": 255, "g": 255, "b": 0}, "category": "secondary"},
+  {"name": "Cyan", "hex": "#00FFFF", "rgb": {"r": 0, "g": 255, "b": 255}, "category": "secondary"},
+  {"name": "Magenta", "hex": "#FF00FF", "rgb": {"r": 255, "g": 0, "b": 255}, "category": "secondary"},
+  {"name": "Orange", "hex": "#FFA500", "rgb": {"r": 255, "g": 165, "b": 0}, "category": "tertiary"},
+  {"name": "Purple", "hex": "#800080", "rgb": {"r": 128, "g": 0, "b": 128}, "category": "tertiary"},
+  {"name": "Pink", "hex": "#FFC0CB", "rgb": {"r": 255, "g": 192, "b": 203}, "category": "tertiary"},
+  {"name": "Brown", "hex": "#A52A2A", "rgb": {"r": 165, "g": 42, "b": 42}, "category": "neutral"},
+  {"name": "Gray", "hex": "#808080", "rgb": {"r": 128, "g": 128, "b": 128}, "category": "neutral"},
+  {"name": "Black", "hex": "#000000", "rgb": {"r": 0, "g": 0, "b": 0}, "category": "neutral"},
+  {"name": "White", "hex": "#FFFFFF", "rgb": {"r": 255, "g": 255, "b": 255}, "category": "neutral"},
+  {"name": "Navy", "hex": "#000080", "rgb": {"r": 0, "g": 0, "b": 128}, "category": "tertiary"},
+  {"name": "Teal", "hex": "#008080", "rgb": {"r": 0, "g": 128, "b": 128}, "category": "tertiary"},
+  {"name": "Coral", "hex": "#FF7F50", "rgb": {"r": 255, "g": 127, "b": 80}, "category": "tertiary"},
+  {"name": "Indigo", "hex": "#4B0082", "rgb": {"r": 75, "g": 0, "b": 130}, "category": "tertiary"},
+  {"name": "Lime", "hex": "#00FF00", "rgb": {"r": 0, "g": 255, "b": 0}, "category": "tertiary"},
+  {"name": "Gold", "hex": "#FFD700", "rgb": {"r": 255, "g": 215, "b": 0}, "category": "tertiary"},
+  {"name": "Silver", "hex": "#C0C0C0", "rgb": {"r": 192, "g": 192, "b": 192}, "category": "neutral"}
+]

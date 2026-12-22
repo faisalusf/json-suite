@@ -1,0 +1,22 @@
+[
+  {"code": "US", "name": "United States", "capital": "Washington, D.C.", "region": "Americas", "population": 331002651, "currency": "USD"},
+  {"code": "GB", "name": "United Kingdom", "capital": "London", "region": "Europe", "population": 67886011, "currency": "GBP"},
+  {"code": "DE", "name": "Germany", "capital": "Berlin", "region": "Europe", "population": 83783942, "currency": "EUR"},
+  {"code": "FR", "name": "France", "capital": "Paris", "region": "Europe", "population": 65273511, "currency": "EUR"},
+  {"code": "JP", "name": "Japan", "capital": "Tokyo", "region": "Asia", "population": 126476461, "currency": "JPY"},
+  {"code": "CN", "name": "China", "capital": "Beijing", "region": "Asia", "population": 1439323776, "currency": "CNY"},
+  {"code": "IN", "name": "India", "capital": "New Delhi", "region": "Asia", "population": 1380004385, "currency": "INR"},
+  {"code": "BR", "name": "Brazil", "capital": "Brasília", "region": "Americas", "population": 212559417, "currency": "BRL"},
+  {"code": "CA", "name": "Canada", "capital": "Ottawa", "region": "Americas", "population": 37742154, "currency": "CAD"},
+  {"code": "AU", "name": "Australia", "capital": "Canberra", "region": "Oceania", "population": 25499884, "currency": "AUD"},
+  {"code": "RU", "name": "Russia", "capital": "Moscow", "region": "Europe", "population": 145934462, "currency": "RUB"},
+  {"code": "IT", "name": "Italy", "capital": "Rome", "region": "Europe", "population": 60461826, "currency": "EUR"},
+  {"code": "ES", "name": "Spain", "capital": "Madrid", "region": "Europe", "population": 46754778, "currency": "EUR"},
+  {"code": "MX", "name": "Mexico", "capital": "Mexico City", "region": "Americas", "population": 128932753, "currency": "MXN"},
+  {"code": "KR", "name": "South Korea", "capital": "Seoul", "region": "Asia", "population": 51269185, "currency": "KRW"},
+  {"code": "NL", "name": "Netherlands", "capital": "Amsterdam", "region": "Europe", "population": 17134872, "currency": "EUR"},
+  {"code": "SE", "name": "Sweden", "capital": "Stockholm", "region": "Europe", "population": 10099265, "currency": "SEK"},
+  {"code": "CH", "name": "Switzerland", "capital": "Bern", "region": "Europe", "population": 8654622, "currency": "CHF"},
+  {"code": "SG", "name": "Singapore", "capital": "Singapore", "region": "Asia", "population": 5850342, "currency": "SGD"},
+  {"code": "NZ", "name": "New Zealand", "capital": "Wellington", "region": "Oceania", "population": 4822233, "currency": "NZD"}
+]

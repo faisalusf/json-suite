@@ -1,0 +1,14 @@
+[
+  {"name": "JavaScript", "year": 1995, "creator": "Brendan Eich", "paradigm": ["event-driven", "functional", "object-oriented"], "typing": "dynamic", "extension": ".js"},
+  {"name": "Python", "year": 1991, "creator": "Guido van Rossum", "paradigm": ["functional", "object-oriented", "procedural"], "typing": "dynamic", "extension": ".py"},
+  {"name": "Java", "year": 1995, "creator": "James Gosling", "paradigm": ["object-oriented", "class-based"], "typing": "static", "extension": ".java"},
+  {"name": "TypeScript", "year": 2012, "creator": "Microsoft", "paradigm": ["object-oriented", "functional"], "typing": "static", "extension": ".ts"},
+  {"name": "Go", "year": 2009, "creator": "Google", "paradigm": ["procedural", "concurrent"], "typing": "static", "extension": ".go"},
+  {"name": "Rust", "year": 2010, "creator": "Graydon Hoare", "paradigm": ["functional", "concurrent", "systems"], "typing": "static", "extension": ".rs"},
+  {"name": "C#", "year": 2000, "creator": "Microsoft", "paradigm": ["object-oriented", "functional"], "typing": "static", "extension": ".cs"},
+  {"name": "Swift", "year": 2014, "creator": "Apple", "paradigm": ["object-oriented", "functional", "protocol-oriented"], "typing": "static", "extension": ".swift"},
+  {"name": "Kotlin", "year": 2011, "creator": "JetBrains", "paradigm": ["object-oriented", "functional"], "typing": "static", "extension": ".kt"},
+  {"name": "Ruby", "year": 1995, "creator": "Yukihiro Matsumoto", "paradigm": ["object-oriented", "functional"], "typing": "dynamic", "extension": ".rb"},
+  {"name": "PHP", "year": 1995, "creator": "Rasmus Lerdorf", "paradigm": ["object-oriented", "procedural"], "typing": "dynamic", "extension": ".php"},
+  {"name": "C++", "year": 1985, "creator": "Bjarne Stroustrup", "paradigm": ["object-oriented", "procedural", "generic"], "typing": "static", "extension": ".cpp"}
+]

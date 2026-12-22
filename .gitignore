@@ -1,0 +1,22 @@
+# IDE and editors
+.vscode/
+.idea/
+*.sublime-*
+
+# Agent/task files (internal)
+.agents/
+
+# Test files
+test.php
+test2.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local config
+.env
+.env.local

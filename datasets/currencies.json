@@ -1,0 +1,17 @@
+[
+  {"code": "USD", "name": "United States Dollar", "symbol": "$", "decimals": 2, "countries": ["United States", "Ecuador", "El Salvador"]},
+  {"code": "EUR", "name": "Euro", "symbol": "€", "decimals": 2, "countries": ["Germany", "France", "Italy", "Spain"]},
+  {"code": "GBP", "name": "British Pound", "symbol": "£", "decimals": 2, "countries": ["United Kingdom"]},
+  {"code": "JPY", "name": "Japanese Yen", "symbol": "¥", "decimals": 0, "countries": ["Japan"]},
+  {"code": "CNY", "name": "Chinese Yuan", "symbol": "¥", "decimals": 2, "countries": ["China"]},
+  {"code": "INR", "name": "Indian Rupee", "symbol": "₹", "decimals": 2, "countries": ["India"]},
+  {"code": "CAD", "name": "Canadian Dollar", "symbol": "$", "decimals": 2, "countries": ["Canada"]},
+  {"code": "AUD", "name": "Australian Dollar", "symbol": "$", "decimals": 2, "countries": ["Australia"]},
+  {"code": "CHF", "name": "Swiss Franc", "symbol": "Fr", "decimals": 2, "countries": ["Switzerland"]},
+  {"code": "KRW", "name": "South Korean Won", "symbol": "₩", "decimals": 0, "countries": ["South Korea"]},
+  {"code": "BRL", "name": "Brazilian Real", "symbol": "R$", "decimals": 2, "countries": ["Brazil"]},
+  {"code": "MXN", "name": "Mexican Peso", "symbol": "$", "decimals": 2, "countries": ["Mexico"]},
+  {"code": "SGD", "name": "Singapore Dollar", "symbol": "$", "decimals": 2, "countries": ["Singapore"]},
+  {"code": "NZD", "name": "New Zealand Dollar", "symbol": "$", "decimals": 2, "countries": ["New Zealand"]},
+  {"code": "SEK", "name": "Swedish Krona", "symbol": "kr", "decimals": 2, "countries": ["Sweden"]}
+]

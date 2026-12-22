@@ -1,0 +1,12 @@
+[
+  {"id": 1, "username": "johndoe", "email": "john.doe@example.com", "name": {"first": "John", "last": "Doe"}, "age": 28, "isActive": true, "role": "admin", "createdAt": "2023-01-15T09:30:00Z"},
+  {"id": 2, "username": "janedoe", "email": "jane.doe@example.com", "name": {"first": "Jane", "last": "Doe"}, "age": 32, "isActive": true, "role": "editor", "createdAt": "2023-02-20T14:15:00Z"},
+  {"id": 3, "username": "bobsmith", "email": "bob.smith@example.com", "name": {"first": "Bob", "last": "Smith"}, "age": 45, "isActive": false, "role": "viewer", "createdAt": "2023-03-10T11:00:00Z"},
+  {"id": 4, "username": "alicew", "email": "alice.w@example.com", "name": {"first": "Alice", "last": "Williams"}, "age": 29, "isActive": true, "role": "editor", "createdAt": "2023-04-05T16:45:00Z"},
+  {"id": 5, "username": "charlie_b", "email": "charlie.brown@example.com", "name": {"first": "Charlie", "last": "Brown"}, "age": 35, "isActive": true, "role": "admin", "createdAt": "2023-05-12T08:20:00Z"},
+  {"id": 6, "username": "diana_p", "email": "diana.prince@example.com", "name": {"first": "Diana", "last": "Prince"}, "age": 31, "isActive": true, "role": "editor", "createdAt": "2023-06-18T13:30:00Z"},
+  {"id": 7, "username": "evan_k", "email": "evan.k@example.com", "name": {"first": "Evan", "last": "Kim"}, "age": 27, "isActive": false, "role": "viewer", "createdAt": "2023-07-22T10:00:00Z"},
+  {"id": 8, "username": "fiona_g", "email": "fiona.g@example.com", "name": {"first": "Fiona", "last": "Garcia"}, "age": 38, "isActive": true, "role": "admin", "createdAt": "2023-08-30T15:10:00Z"},
+  {"id": 9, "username": "george_m", "email": "george.m@example.com", "name": {"first": "George", "last": "Martinez"}, "age": 42, "isActive": true, "role": "editor", "createdAt": "2023-09-14T09:45:00Z"},
+  {"id": 10, "username": "hannah_l", "email": "hannah.lee@example.com", "name": {"first": "Hannah", "last": "Lee"}, "age": 26, "isActive": true, "role": "viewer", "createdAt": "2023-10-08T12:20:00Z"}
+]

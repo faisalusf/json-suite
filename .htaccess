@@ -1,0 +1,94 @@
+# === UTF-8 Encoding ===
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .php .css .js .json .xml .svg .md .txt
+
+# === MIME Types ===
+AddType text/html .html .php
+AddType text/css .css
+AddType application/javascript .js
+AddType application/json .json
+AddType image/svg+xml .svg
+AddType text/xml .xml
+AddType application/font-woff2 .woff2
+AddType text/markdown .md
+AddType text/plain .txt
+
+# === Clean URLs (remove .html/.php extension) ===
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Content Negotiation: Serve Markdown for Accept: text/markdown on homepage
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteCond %{REQUEST_URI} ^/?$
+  RewriteRule ^$ /index.md [L,T=text/markdown]
+
+  # Redirect www to apex domain (non-www)
+  RewriteCond %{HTTP_HOST} ^www\.jsonsuit\.com [NC]
+  RewriteRule ^(.*)$ https://jsonsuit.com/$1 [L,R=301]
+
+  # Redirect old URLs to merged pages
+  RewriteRule ^csv-to-json$ /json-csv [R=301,L]
+  RewriteRule ^json-to-csv$ /json-csv [R=301,L]
+  RewriteRule ^xml-to-json$ /xml-json [R=301,L]
+  RewriteRule ^json-to-xml$ /xml-json [R=301,L]
+  RewriteRule ^privacy$ /privacy-policy [R=301,L]
+
+  # Redirect /index.html or /index.php to root /
+  RewriteCond %{THE_REQUEST} \s/index\.(html|php)[\s?] [NC]
+  RewriteRule ^index\.(html|php)$ / [R=301,L]
+
+  # Redirect /page.html to /page (301 permanent)
+  RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+  RewriteRule ^ /%1 [R=301,L]
+
+  # Redirect /page.php to /page (301 permanent)
+  RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+  RewriteRule ^ /%1 [R=301,L]
+
+  # Internally serve /page as /page.php (without changing URL)
+  # Try PHP first, then fall back to HTML
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_URI} !\.(txt|xml|json|css|js|svg|png|ico|dat|webmanifest|md)$ [NC]
+  RewriteCond %{REQUEST_FILENAME}.php -f
+  RewriteRule ^(.+)$ $1.php [L]
+
+  # Fallback to HTML if PHP doesn't exist
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_URI} !\.(txt|xml|json|css|js|svg|png|ico|dat|webmanifest|md)$ [NC]
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ $1.html [L]
+</IfModule>
+
+# === GZIP Compression ===
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json text/xml image/svg+xml
+</IfModule>
+
+# === Browser Caching ===
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 1 hour"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/x-icon "access plus 1 year"
+</IfModule>
+
+# === Security Headers ===
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+  Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.sheetjs.com https://www.googletagmanager.com https://analytics.ahrefs.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://adservice.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://adservice.google.com https://*.googlesyndication.com https://*.doubleclick.net; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://fundingchoicesmessages.google.com; connect-src 'self' https://www.google-analytics.com https://analytics.ahrefs.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://adservice.google.com https://fundingchoicesmessages.google.com"
+</IfModule>
+
+# === Prevent Directory Listing ===
+Options -Indexes
+
+# === Custom Error Page (now PHP) ===
+ErrorDocument 404 /404.php
