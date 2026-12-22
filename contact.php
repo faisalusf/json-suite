@@ -45,18 +45,18 @@
 
     <div class="panel">
       <div style="padding:1.5rem">
-        <form id="contactForm" action="https://formspree.io/f/xojyllrp" method="POST" onsubmit="return handleSubmit(event)">
+        <form id="contactForm" action="https://formspree.io/f/xojyllrp" method="POST">
           <div style="margin-bottom:1rem">
             <label style="display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem;color:var(--text)">Name</label>
-            <input type="text" id="name" required style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none" placeholder="Your name">
+            <input type="text" name="name" id="name" required style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none" placeholder="Your name">
           </div>
           <div style="margin-bottom:1rem">
             <label style="display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem;color:var(--text)">Email</label>
-            <input type="email" id="email" required style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none" placeholder="your@email.com">
+            <input type="email" name="email" id="email" required style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none" placeholder="your@email.com">
           </div>
           <div style="margin-bottom:1rem">
             <label style="display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem;color:var(--text)">Subject</label>
-            <select id="subject" style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none">
+            <select name="subject" id="subject" style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none">
               <option>Bug Report</option>
               <option>Feature Request</option>
               <option>General Feedback</option>
@@ -65,8 +65,10 @@
           </div>
           <div style="margin-bottom:1.25rem">
             <label style="display:block;font-size:.85rem;font-weight:600;margin-bottom:.35rem;color:var(--text)">Message</label>
-            <textarea id="message" required rows="5" style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none;resize:vertical;font-family:inherit" placeholder="Describe your issue or suggestion..."></textarea>
+            <textarea name="message" id="message" required rows="5" style="width:100%;padding:.55rem .75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-size:.9rem;outline:none;resize:vertical;font-family:inherit" placeholder="Describe your issue or suggestion..."></textarea>
           </div>
+          <input type="hidden" name="_subject" value="New Contact Form Submission - JSON Suite">
+          <input type="hidden" name="_next" value="https://jsonsuit.com/contact?success=true">
           <button type="submit" class="btn btn-primary" style="padding:.6rem 1.5rem">📨 Send Message</button>
         </form>
         <div id="formStatus" class="status" style="margin-top:.75rem"></div>
@@ -86,38 +88,11 @@
 
   <script defer src="assets/js/layout.js?v=30"></script>
   <script>
-    async function handleSubmit(e) {
-      e.preventDefault();
-      const status = document.getElementById('formStatus');
-      const form = document.getElementById('contactForm');
-      const btn = form.querySelector('button[type="submit"]');
-      btn.disabled = true;
-      btn.textContent = 'Sending...';
-      try {
-        const res = await fetch('https://formspree.io/f/xojyllrp', {
-          method: 'POST',
-          headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-          body: JSON.stringify({
-            name: document.getElementById('name').value,
-            email: document.getElementById('email').value,
-            subject: document.getElementById('subject').value,
-            message: document.getElementById('message').value
-          })
-        });
-        if (res.ok) {
-          status.className = 'status ok';
-          status.textContent = '✓ Thank you! Your message has been sent.';
-          form.reset();
-        } else {
-          throw new Error();
-        }
-      } catch {
-        status.className = 'status error';
-        status.textContent = '✗ Something went wrong. Please try again or email us directly.';
-      }
-      btn.disabled = false;
-      btn.textContent = '📨 Send Message';
-      return false;
+    // Show success message if redirected back after form submission
+    if (window.location.search.includes('success=true')) {
+      document.getElementById('formStatus').className = 'status ok';
+      document.getElementById('formStatus').textContent = '✓ Thank you! Your message has been sent.';
+      history.replaceState(null, '', '/contact');
     }
   </script>
 </body>
