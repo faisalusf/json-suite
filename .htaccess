@@ -26,10 +26,14 @@ AddType text/plain .txt
   RewriteCond %{HTTP_HOST} ^www\.jsonsuit\.com [NC]
   RewriteRule ^(.*)$ https://jsonsuit.com/$1 [L,R=301]
 
-  # Remove trailing slashes from ALL URLs (including directories like /datasets/)
-  # This fixes 500/403 errors and ensures consistent URLs
+  # Remove trailing slashes EXCEPT for directories with index.php (like /blog/)
+  # This fixes 500 errors on URLs like /json-formatter/
+  RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_URI} (.+)/$
   RewriteRule ^ %1 [R=301,L]
+
+  # Special case: /datasets/ should redirect to /datasets (directory exists but we serve datasets.php)
+  RewriteRule ^datasets/$ /datasets [R=301,L]
 
   # Redirect old URLs to merged pages
   # Also redirect /json-diff to /json-compare (page doesn't exist)
