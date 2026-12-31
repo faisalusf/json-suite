@@ -46,12 +46,12 @@
   <div class="container">
     <div class="tool-header" style="margin-top:2rem">
       <h1>Frequently Asked Questions</h1>
-      <p>Everything you need to know about JSON Tools ó grouped by tool.</p>
+      <p>Everything you need to know about JSON Tools ÔøΩ grouped by tool.</p>
     </div>
 
     <!-- General -->
     <div class="faq">
-      <h2>?? General</h2>
+      <h2>üìã General</h2>
       <details><summary>Is my data safe?</summary><p>Yes. All processing happens in your browser. No data is ever sent to a server.</p></details>
       <details><summary>Do I need to create an account?</summary><p>No. All tools are free and require no sign-up.</p></details>
       <details><summary>What browsers are supported?</summary><p>All modern browsers - Chrome, Firefox, Safari, and Edge.</p></details>
@@ -61,7 +61,7 @@
 
     <!-- Formatter & Validator -->
     <div class="faq">
-      <h2>? JSON Formatter & Validator</h2>
+      <h2>‚ú® JSON Formatter & Validator</h2>
       <details><summary>What is JSON formatting?</summary><p>JSON formatting (pretty-printing) adds indentation and line breaks to make JSON data human-readable.</p></details>
       <details><summary>What does minify mean?</summary><p>Minifying removes all unnecessary whitespace to reduce file size - useful for production APIs and configs.</p></details>
       <details><summary>How does validation work?</summary><p>The validator parses your JSON and reports the exact position of any syntax errors like missing commas, brackets, or quotes.</p></details>
@@ -69,7 +69,7 @@
 
     <!-- JSON ? CSV -->
     <div class="faq">
-      <h2>?? JSON ? CSV Converter</h2>
+      <h2>üìä JSON ‚Üî CSV Converter</h2>
       <details><summary>What JSON format is supported for JSON to CSV?</summary><p>The input must be a JSON array of objects, e.g. [{"key":"value"}, ...]. Nested objects are flattened using dot notation.</p></details>
       <details><summary>What CSV format is supported for CSV to JSON?</summary><p>Standard comma-separated values with the first row as headers. Quoted fields and commas within quotes are handled correctly.</p></details>
       <details><summary>Can I upload a file?</summary><p>Yes. Drag & drop a file onto the drop zone, or click it to browse. Supports .json and .csv files up to 10MB.</p></details>
@@ -77,7 +77,7 @@
 
     <!-- JSON ? XML -->
     <div class="faq">
-      <h2>?? JSON ? XML Converter</h2>
+      <h2>üîÑ JSON ‚Üî XML Converter</h2>
       <details><summary>How are XML attributes handled?</summary><p>Attributes become JSON keys prefixed with @ (e.g., @id). When converting back, keys starting with @ become XML attributes.</p></details>
       <details><summary>Are repeated elements supported?</summary><p>Yes. If an XML element appears multiple times, it becomes a JSON array automatically.</p></details>
       <details><summary>What root element is used for JSON to XML?</summary><p>If your JSON has a single top-level key, that key becomes the root element. Otherwise, a &lt;root&gt; wrapper is added.</p></details>
@@ -87,7 +87,7 @@
 
     <!-- JSON ? YAML -->
     <div class="faq">
-      <h2>?? JSON ? YAML Converter</h2>
+      <h2>üìÑ JSON ‚Üî YAML Converter</h2>
       <details><summary>What is YAML?</summary><p>YAML (YAML Ain't Markup Language) is a human-readable data serialization format commonly used for configuration files (Docker, Kubernetes, CI/CD pipelines, etc.).</p></details>
       <details><summary>Does it handle nested objects?</summary><p>Yes. Nested JSON objects are converted to indented YAML blocks, and nested YAML is parsed back into JSON objects correctly.</p></details>
       <details><summary>Are arrays supported?</summary><p>Yes. JSON arrays become YAML lists with dash (-) notation, and YAML lists are converted back to JSON arrays.</p></details>
@@ -97,7 +97,7 @@
 
     <!-- JSON ? Excel -->
     <div class="faq">
-      <h2>?? JSON ? Excel Converter</h2>
+      <h2>üìó JSON ‚Üí Excel Converter</h2>
       <details><summary>What JSON format is supported?</summary><p>The input must be a JSON array of objects. Nested objects are flattened using dot notation (e.g., address.city).</p></details>
       <details><summary>Do I need Microsoft Excel?</summary><p>No. The .xlsx file can be opened in Excel, Google Sheets, LibreOffice, or any spreadsheet app.</p></details>
       <details><summary>Is there a row limit?</summary><p>Excel supports up to ~1 million rows. For browser performance, we recommend keeping it under 50,000 rows.</p></details>
@@ -105,7 +105,7 @@
 
     <!-- JSON Compare -->
     <div class="faq">
-      <h2>?? JSON Compare & Diff</h2>
+      <h2>üîç JSON Compare & Diff</h2>
       <details><summary>What types of differences are detected?</summary><p>The tool detects added keys (present only in right), removed keys (present only in left), and changed values (same key, different value).</p></details>
       <details><summary>Does it support nested JSON?</summary><p>Yes. Nested objects are compared recursively, and differences at any depth are highlighted.</p></details>
       <details><summary>Can I compare JSON arrays?</summary><p>Yes. Arrays are compared element-by-element. If lengths differ, extra elements are shown as added or removed.</p></details>
@@ -113,7 +113,7 @@
 
     <!-- Auto-Fix -->
     <div class="faq">
-      <h2>?? Auto-Fix Invalid JSON</h2>
+      <h2>üîß Auto-Fix Invalid JSON</h2>
       <details><summary>What issues can be auto-fixed?</summary><p>Missing commas between values, unquoted keys, single quotes, trailing commas, smart/curly quotes, unmatched brackets and braces, and BOM characters.</p></details>
       <details><summary>Will it always produce valid JSON?</summary><p>In most cases, yes. For severely malformed input, the tool will apply as many fixes as possible and report if the result is still invalid.</p></details>
       <details><summary>Does it change my data?</summary><p>No. The fixer only repairs structural issues. Your actual data values remain unchanged.</p></details>
@@ -122,16 +122,16 @@
 
     <!-- Tree Viewer -->
     <div class="faq">
-      <h2>?? JSON Tree Viewer</h2>
+      <h2>üå≥ JSON Tree Viewer</h2>
       <details><summary>Can I search inside the tree?</summary><p>Yes. Type in the search box to highlight matching keys and values. The match count is shown in real-time.</p></details>
       <details><summary>How deep can the tree go?</summary><p>There's no depth limit. Deeply nested JSON is fully supported with expand/collapse at every level.</p></details>
       <details><summary>Can I expand or collapse everything at once?</summary><p>Yes. Use the "Expand All" and "Collapse All" buttons above the tree.</p></details>
-      <details><summary>Does it preview images?</summary><p>Yes! If a string value looks like an image URL (jpg, png, gif, webp, svg, etc.), you'll see a ??? icon. Hover over it to see a live preview of the image.</p></details>
+      <details><summary>Does it preview images?</summary><p>Yes! If a string value looks like an image URL (jpg, png, gif, webp, svg, etc.), you'll see a üñºÔ∏è icon. Hover over it to see a live preview of the image.</p></details>
     </div>
 
     <!-- URL Encode/Decode -->
     <div class="faq">
-      <h2>?? URL Encode/Decode</h2>
+      <h2>üîó URL Encode/Decode</h2>
       <details><summary>What is URL encoding?</summary><p>URL encoding (percent-encoding) converts special characters into a format safe for URLs. For example, spaces become %20 or +, and @ becomes %40.</p></details>
       <details><summary>When should I use URL encoding?</summary><p>Use it when passing data in URL query strings, form submissions, or any time special characters need to be in a URL.</p></details>
       <details><summary>What's the difference between encodeURI and encodeURIComponent?</summary><p>encodeURIComponent encodes more characters and is safer for query parameters. encodeURI preserves URL structure characters like : / ? #.</p></details>
@@ -140,7 +140,7 @@
 
     <!-- JSON5 -->
     <div class="faq">
-      <h2>?? JSON5 Formatter</h2>
+      <h2>üìù JSON5 Formatter</h2>
       <details><summary>What is JSON5?</summary><p>JSON5 is an extension of JSON that allows comments, trailing commas, unquoted keys, single quotes, hex numbers, Infinity, NaN, and multi-line strings.</p></details>
       <details><summary>What's the difference between JSON5 and JSONC?</summary><p>JSONC only adds comments and trailing commas. JSON5 adds more features like unquoted keys, single quotes, hex numbers, and special values (Infinity, NaN).</p></details>
       <details><summary>Can I convert JSON5 to standard JSON?</summary><p>Yes. Use the "Convert to JSON" mode to strip all JSON5-specific syntax and produce valid standard JSON.</p></details>
@@ -148,8 +148,8 @@
     </div>
 
     <div style="margin-top:2rem;text-align:center">
-      <p style="font-size:.9rem;color:var(--muted)">Try our tools: <a href="json-formatter">JSON Formatter</a> ∑ <a href="json-compare">Compare</a> ∑ <a href="fix-json">Fix JSON</a> ∑ <a href="json-csv">JSON ? CSV</a> ∑ <a href="url-encode">URL Encode</a> ∑ <a href="json5">JSON5</a> ∑ <a href="bulk-convert">Bulk Convert</a></p>
-      <p style="font-size:.82rem;color:var(--muted);margin-top:.5rem"><a href="about">About Us</a> ∑ <a href="privacy-policy">Privacy Policy</a> ∑ <a href="contact">Contact</a></p>
+      <p style="font-size:.9rem;color:var(--muted)">Try our tools: <a href="json-formatter">JSON Formatter</a> ÔøΩ <a href="json-compare">Compare</a> ÔøΩ <a href="fix-json">Fix JSON</a> ÔøΩ <a href="json-csv">JSON ? CSV</a> ÔøΩ <a href="url-encode">URL Encode</a> ÔøΩ <a href="json5">JSON5</a> ÔøΩ <a href="bulk-convert">Bulk Convert</a></p>
+      <p style="font-size:.82rem;color:var(--muted);margin-top:.5rem"><a href="about">About Us</a> ÔøΩ <a href="privacy-policy">Privacy Policy</a> ÔøΩ <a href="contact">Contact</a></p>
     </div>
   </div>
 
