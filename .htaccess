@@ -26,6 +26,12 @@ AddType text/plain .txt
   RewriteCond %{HTTP_HOST} ^www\.jsonsuit\.com [NC]
   RewriteRule ^(.*)$ https://jsonsuit.com/$1 [L,R=301]
 
+  # Remove trailing slashes (except for real directories)
+  # This fixes 500 errors on URLs like /json-formatter/
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} (.+)/$
+  RewriteRule ^ %1 [R=301,L]
+
   # Redirect old URLs to merged pages
   RewriteRule ^csv-to-json$ /json-csv [R=301,L]
   RewriteRule ^json-to-csv$ /json-csv [R=301,L]
@@ -46,6 +52,9 @@ AddType text/plain .txt
   RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
   RewriteCond %{REQUEST_URI} !^/send-mail\.php$ [NC]
   RewriteRule ^ /%1 [R=301,L]
+
+  # Handle /datasets specially (directory exists but we want datasets.php)
+  RewriteRule ^datasets$ datasets.php [L]
 
   # Internally serve /page as /page.php (without changing URL)
   # Try PHP first, then fall back to HTML
