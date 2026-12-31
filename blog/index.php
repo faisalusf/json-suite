@@ -257,6 +257,36 @@
       </a>
     </div>
 
+    <div class="panel" style="margin-bottom:1.5rem">
+      <a href="fix-invalid-json" style="text-decoration:none;display:block;padding:1.5rem">
+        <span class="card-badge hot" style="margin-bottom:.5rem">Troubleshooting</span>
+        <h2 style="font-size:1.2rem;margin-bottom:.35rem;color:var(--text)">How to Fix Invalid JSON: Common Errors and Auto-Repair Solutions</h2>
+        <p style="color:var(--muted);font-size:.9rem;margin-bottom:.5rem">Learn how to identify and fix common JSON syntax errors like missing commas, unquoted keys, and trailing commas. Plus, discover tools that auto-repair broken JSON instantly.</p>
+        <p style="color:var(--muted);font-size:.78rem;margin-bottom:.5rem">Updated: June 15, 2024 · 10 min read</p>
+        <span style="font-size:.78rem;color:var(--accent)">Read article →</span>
+      </a>
+    </div>
+
+    <div class="panel" style="margin-bottom:1.5rem">
+      <a href="jwt-decoder-guide" style="text-decoration:none;display:block;padding:1.5rem">
+        <span class="card-badge hot" style="margin-bottom:.5rem">Security</span>
+        <h2 style="font-size:1.2rem;margin-bottom:.35rem;color:var(--text)">JWT Decoder: How to Inspect JSON Web Tokens Safely</h2>
+        <p style="color:var(--muted);font-size:.9rem;margin-bottom:.5rem">Learn how to decode and inspect JWTs securely using client-side tools. Understand JWT structure, common claims, and why you should never paste tokens into server-side decoders.</p>
+        <p style="color:var(--muted);font-size:.78rem;margin-bottom:.5rem">Updated: June 15, 2024 · 10 min read</p>
+        <span style="font-size:.78rem;color:var(--accent)">Read article →</span>
+      </a>
+    </div>
+
+    <div class="panel" style="margin-bottom:1.5rem">
+      <a href="llm-token-counter" style="text-decoration:none;display:block;padding:1.5rem">
+        <span class="card-badge hot" style="margin-bottom:.5rem">AI</span>
+        <h2 style="font-size:1.2rem;margin-bottom:.35rem;color:var(--text)">LLM Token Counter: Estimate OpenAI API Costs Before You Pay</h2>
+        <p style="color:var(--muted);font-size:.9rem;margin-bottom:.5rem">Learn how to count tokens and estimate OpenAI API costs before making expensive API calls. Optimize prompts and budget your LLM projects effectively.</p>
+        <p style="color:var(--muted);font-size:.78rem;margin-bottom:.5rem">Updated: June 15, 2024 · 10 min read</p>
+        <span style="font-size:.78rem;color:var(--accent)">Read article →</span>
+      </a>
+    </div>
+
   </div>
 
   <?php include '../includes/footer.php'; ?>

@@ -57,4 +57,7 @@
   <url><loc>https://jsonsuit.com/blog/jsonpath-tutorial</loc><lastmod>2025-01-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://jsonsuit.com/blog/llm-tokens-guide</loc><lastmod>2025-01-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://jsonsuit.com/blog/typescript-from-json</loc><lastmod>2025-01-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jsonsuit.com/blog/fix-invalid-json</loc><lastmod>2024-06-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jsonsuit.com/blog/jwt-decoder-guide</loc><lastmod>2024-06-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://jsonsuit.com/blog/llm-token-counter</loc><lastmod>2024-06-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
