@@ -71,7 +71,7 @@
     <!-- ========== JSON ? CSV Mode ========== -->
     <div class="mode-section active" id="mode-j2c">
       <div class="drop-zone" id="dropZone-j2c">
-        ?? Drag & drop a .json file here, or click to browse
+        üìÅ Drag & drop a .json file here, or click to browse
         <input type="file" accept=".json">
       </div>
 
@@ -81,11 +81,11 @@
       </div>
 
       <div class="btn-row" id="btnRow">
-        <button class="btn btn-primary" onclick="j2c_convert()">? Convert to CSV</button>
-        <button class="btn btn-outline" onclick="j2c_copy()">?? Copy CSV</button>
-        <button class="btn btn-outline" onclick="j2c_download()">? Download CSV</button>
-        <button class="btn btn-danger" onclick="j2c_clear()">? Clear</button>
-        <button class="btn-ghost" onclick="j2c_loadSample()">?? Load Sample</button>
+        <button class="btn btn-primary" onclick="j2c_convert()">‚ö° Convert to CSV</button>
+        <button class="btn btn-outline" onclick="j2c_copy()">üìã Copy CSV</button>
+        <button class="btn btn-outline" onclick="j2c_download()">‚¨á Download CSV</button>
+        <button class="btn btn-danger" onclick="j2c_clear()">‚úï Clear</button>
+        <button class="btn-ghost" onclick="j2c_loadSample()">üìÑ Load Sample</button>
       </div>
 
       <div id="loading-j2c" class="loading"><div class="spinner"></div> Converting...</div>
@@ -101,7 +101,7 @@
     <!-- ========== CSV ? JSON Mode ========== -->
     <div class="mode-section" id="mode-c2j">
       <div class="drop-zone" id="dropZone-c2j">
-        ?? Drag & drop a .csv file here, or click to browse
+        üìÅ Drag & drop a .csv file here, or click to browse
         <input type="file" accept=".csv,.txt">
       </div>
 
@@ -111,11 +111,11 @@
       </div>
 
       <div class="btn-row" id="btnRowC2J">
-        <button class="btn btn-primary" onclick="c2j_convert()">? Convert to JSON</button>
-        <button class="btn btn-outline" onclick="c2j_copy()">?? Copy JSON</button>
-        <button class="btn btn-outline" onclick="c2j_download()">? Download JSON</button>
-        <button class="btn btn-danger" onclick="c2j_clear()">? Clear</button>
-        <button class="btn-ghost" onclick="c2j_loadSample()">?? Load Sample</button>
+        <button class="btn btn-primary" onclick="c2j_convert()">‚ö° Convert to JSON</button>
+        <button class="btn btn-outline" onclick="c2j_copy()">üìã Copy JSON</button>
+        <button class="btn btn-outline" onclick="c2j_download()">‚¨á Download JSON</button>
+        <button class="btn btn-danger" onclick="c2j_clear()">‚úï Clear</button>
+        <button class="btn-ghost" onclick="c2j_loadSample()">üìÑ Load Sample</button>
       </div>
 
       <div id="loading-c2j" class="loading"><div class="spinner"></div> Converting...</div>
@@ -171,19 +171,19 @@ Charlie,35,Chicago</div>
       <h2>Related Tools</h2>
       <div class="split" style="gap:.75rem;margin-top:.75rem">
         <a href="json-to-excel" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? JSON ? Excel</h3><p style="color:var(--muted);font-size:.82rem">Export JSON directly to .xlsx spreadsheet files.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">üìó JSON ‚Üí Excel</h3><p style="color:var(--muted);font-size:.82rem">Export JSON directly to .xlsx spreadsheet files.</p></div>
         </a>
         <a href="xml-json" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? JSON ? XML</h3><p style="color:var(--muted);font-size:.82rem">Convert between JSON and XML formats.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">üîÑ JSON ‚Üî XML</h3><p style="color:var(--muted);font-size:.82rem">Convert between JSON and XML formats.</p></div>
         </a>
         <a href="json-yaml" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? JSON ? YAML</h3><p style="color:var(--muted);font-size:.82rem">Convert JSON to YAML for configs and back.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">üìÑ JSON ‚Üî YAML</h3><p style="color:var(--muted);font-size:.82rem">Convert JSON to YAML for configs and back.</p></div>
         </a>
         <a href="json-formatter" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">? JSON Formatter</h3><p style="color:var(--muted);font-size:.82rem">Format and validate your JSON before converting.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">‚ú® JSON Formatter</h3><p style="color:var(--muted);font-size:.82rem">Format and validate your JSON before converting.</p></div>
         </a>
         <a href="bulk-convert" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? Bulk Convert</h3><p style="color:var(--muted);font-size:.82rem">Convert multiple files at once. Download as ZIP.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">üì¶ Bulk Convert</h3><p style="color:var(--muted);font-size:.82rem">Convert multiple files at once. Download as ZIP.</p></div>
         </a>
       </div>
     </div>
@@ -204,10 +204,10 @@ Charlie,35,Chicago</div>
       <h3 style="font-size:1rem;margin-bottom:.5rem;margin-top:1.5rem">Handling Arrays in CSV Conversion</h3>
       <p style="color:var(--muted);font-size:.9rem;line-height:1.8;margin-bottom:1rem">Arrays present a special challenge for JSON to CSV conversion because CSV has no native way to represent multiple values in a single cell. Different conversion approaches handle this differently:</p>
       <ul style="color:var(--muted);font-size:.9rem;line-height:2;padding-left:1.5rem">
-        <li><strong>Stringify the array</strong> ó Convert the array to a JSON string within the cell: <code>"[1, 2, 3]"</code></li>
-        <li><strong>Join with delimiter</strong> ó Combine values with a separator: <code>"1|2|3"</code> or <code>"1;2;3"</code></li>
-        <li><strong>Create multiple columns</strong> ó Generate columns like <code>items.0</code>, <code>items.1</code>, <code>items.2</code></li>
-        <li><strong>Expand to multiple rows</strong> ó Create one row per array element, duplicating parent data</li>
+        <li><strong>Stringify the array</strong> ÔøΩ Convert the array to a JSON string within the cell: <code>"[1, 2, 3]"</code></li>
+        <li><strong>Join with delimiter</strong> ÔøΩ Combine values with a separator: <code>"1|2|3"</code> or <code>"1;2;3"</code></li>
+        <li><strong>Create multiple columns</strong> ÔøΩ Generate columns like <code>items.0</code>, <code>items.1</code>, <code>items.2</code></li>
+        <li><strong>Expand to multiple rows</strong> ÔøΩ Create one row per array element, duplicating parent data</li>
       </ul>
       <p style="color:var(--muted);font-size:.9rem;line-height:1.8;margin-bottom:1rem">This tool uses the stringify approach for nested arrays to preserve data integrity without creating excessive columns. You can always post-process the CSV to handle arrays differently based on your needs.</p>
 
@@ -218,20 +218,20 @@ Charlie,35,Chicago</div>
       <h3 style="font-size:1rem;margin-bottom:.5rem;margin-top:1.5rem">CSV Delimiter Options</h3>
       <p style="color:var(--muted);font-size:.9rem;line-height:1.8;margin-bottom:1rem">While commas are the standard delimiter, CSV files can use other separators depending on regional settings and application requirements:</p>
       <ul style="color:var(--muted);font-size:.9rem;line-height:2;padding-left:1.5rem">
-        <li><strong>Comma (,)</strong> ó Standard in most English-speaking regions. Default for this tool.</li>
-        <li><strong>Semicolon (;)</strong> ó Common in Europe where commas are used as decimal separators.</li>
-        <li><strong>Tab (\t)</strong> ó Called TSV (Tab-Separated Values). Useful when data contains commas.</li>
-        <li><strong>Pipe (|)</strong> ó Used in some database exports and data pipelines.</li>
+        <li><strong>Comma (,)</strong> ÔøΩ Standard in most English-speaking regions. Default for this tool.</li>
+        <li><strong>Semicolon (;)</strong> ÔøΩ Common in Europe where commas are used as decimal separators.</li>
+        <li><strong>Tab (\t)</strong> ÔøΩ Called TSV (Tab-Separated Values). Useful when data contains commas.</li>
+        <li><strong>Pipe (|)</strong> ÔøΩ Used in some database exports and data pipelines.</li>
       </ul>
 
       <h3 style="font-size:1rem;margin-bottom:.5rem;margin-top:1.5rem">Common Conversion Pitfalls</h3>
       <p style="color:var(--muted);font-size:.9rem;line-height:1.8;margin-bottom:1rem">Several issues frequently cause problems during JSON to CSV conversion:</p>
       <ul style="color:var(--muted);font-size:.9rem;line-height:2;padding-left:1.5rem">
-        <li><strong>Special characters</strong> ó Commas, quotes, and newlines within values must be properly escaped with quotes.</li>
-        <li><strong>Inconsistent objects</strong> ó JSON arrays where objects have different keys require column alignment.</li>
-        <li><strong>Unicode characters</strong> ó Ensure proper encoding (UTF-8) to preserve international characters.</li>
-        <li><strong>Large datasets</strong> ó Very large JSON files may exceed browser memory limits for conversion.</li>
-        <li><strong>Date formats</strong> ó JSON dates as ISO strings may not parse correctly in all spreadsheet applications.</li>
+        <li><strong>Special characters</strong> ÔøΩ Commas, quotes, and newlines within values must be properly escaped with quotes.</li>
+        <li><strong>Inconsistent objects</strong> ÔøΩ JSON arrays where objects have different keys require column alignment.</li>
+        <li><strong>Unicode characters</strong> ÔøΩ Ensure proper encoding (UTF-8) to preserve international characters.</li>
+        <li><strong>Large datasets</strong> ÔøΩ Very large JSON files may exceed browser memory limits for conversion.</li>
+        <li><strong>Date formats</strong> ÔøΩ JSON dates as ISO strings may not parse correctly in all spreadsheet applications.</li>
       </ul>
 
       <h3 style="font-size:1rem;margin-bottom:.5rem;margin-top:1.5rem">Use Cases for JSON to CSV Conversion</h3>

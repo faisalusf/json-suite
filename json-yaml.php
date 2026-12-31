@@ -25,7 +25,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:image:alt" content="JSON Suite - Free Online JSON Tools for Developers">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="JSON ? YAML Converter - JSON Suite">
+  <meta name="twitter:title" content="JSON ↔ YAML Converter - JSON Suite">
   <meta name="twitter:description" content="Convert JSON to YAML and YAML to JSON online for free. Perfect for Kubernetes and Docker configs.">
   <meta name="twitter:image" content="https://jsonsuit.com/assets/icons/og-image.png">
   <meta name="twitter:site" content="@jsonsuite">
@@ -51,20 +51,20 @@
 
   <div class="container">
     <div class="tool-header">
-      <h1>JSON ? YAML Converter</h1>
+      <h1>JSON ↔ YAML Converter</h1>
       <p>Convert between JSON and YAML in either direction. Paste data or drag & drop a file.</p>
     </div>
 
     <!-- Tab Switcher -->
     <div class="mode-tabs">
-      <button class="mode-tab active" onclick="switchMode('j2y')">JSON ? YAML</button>
-      <button class="mode-tab" onclick="switchMode('y2j')">YAML ? JSON</button>
+      <button class="mode-tab active" onclick="switchMode('j2y')">JSON → YAML</button>
+      <button class="mode-tab" onclick="switchMode('y2j')">YAML → JSON</button>
     </div>
 
-    <!-- ========== JSON ? YAML Mode ========== -->
+    <!-- ========== JSON → YAML Mode ========== -->
     <div class="mode-section active" id="mode-j2y">
       <div class="drop-zone" id="dropZone-j2y">
-        ?? Drag & drop a .json file here, or click to browse
+        📁 Drag & drop a .json file here, or click to browse
         <input type="file" accept=".json,.txt">
       </div>
 
@@ -74,11 +74,11 @@
       </div>
 
       <div class="btn-row" id="btnRow">
-        <button class="btn btn-primary" onclick="j2y_convert()">? Convert to YAML</button>
-        <button class="btn btn-outline" onclick="j2y_copy()">?? Copy YAML</button>
-        <button class="btn btn-outline" onclick="j2y_download()">? Download .yaml</button>
-        <button class="btn btn-danger" onclick="j2y_clear()">? Clear</button>
-        <button class="btn-ghost" onclick="j2y_loadSample()">?? Load Sample</button>
+        <button class="btn btn-primary" onclick="j2y_convert()">⚡ Convert to YAML</button>
+        <button class="btn btn-outline" onclick="j2y_copy()">📋 Copy YAML</button>
+        <button class="btn btn-outline" onclick="j2y_download()">⬇ Download .yaml</button>
+        <button class="btn btn-danger" onclick="j2y_clear()">✕ Clear</button>
+        <button class="btn-ghost" onclick="j2y_loadSample()">📄 Load Sample</button>
       </div>
 
       <div id="loading-j2y" class="loading"><div class="spinner"></div> Converting...</div>
@@ -90,10 +90,10 @@
       </div>
     </div>
 
-    <!-- ========== YAML ? JSON Mode ========== -->
+    <!-- ========== YAML → JSON Mode ========== -->
     <div class="mode-section" id="mode-y2j">
       <div class="drop-zone" id="dropZone-y2j">
-        ?? Drag & drop a .yaml / .yml file here, or click to browse
+        📁 Drag & drop a .yaml / .yml file here, or click to browse
         <input type="file" accept=".yaml,.yml,.txt">
       </div>
 
@@ -103,11 +103,11 @@
       </div>
 
       <div class="btn-row" id="btnRowY2J">
-        <button class="btn btn-primary" onclick="y2j_convert()">? Convert to JSON</button>
-        <button class="btn btn-outline" onclick="y2j_copy()">?? Copy JSON</button>
-        <button class="btn btn-outline" onclick="y2j_download()">? Download .json</button>
-        <button class="btn btn-danger" onclick="y2j_clear()">? Clear</button>
-        <button class="btn-ghost" onclick="y2j_loadSample()">?? Load Sample</button>
+        <button class="btn btn-primary" onclick="y2j_convert()">⚡ Convert to JSON</button>
+        <button class="btn btn-outline" onclick="y2j_copy()">📋 Copy JSON</button>
+        <button class="btn btn-outline" onclick="y2j_download()">⬇ Download .json</button>
+        <button class="btn btn-danger" onclick="y2j_clear()">✕ Clear</button>
+        <button class="btn-ghost" onclick="y2j_loadSample()">📄 Load Sample</button>
       </div>
 
       <div id="loading-y2j" class="loading"><div class="spinner"></div> Converting...</div>
@@ -124,7 +124,7 @@
       <h2>Examples</h2>
       <div class="split">
         <div>
-          <p style="color:var(--muted);font-size:.85rem;margin-bottom:.35rem"><strong>JSON ? YAML Input:</strong></p>
+          <p style="color:var(--muted);font-size:.85rem;margin-bottom:.35rem"><strong>JSON → YAML Input:</strong></p>
           <div class="example-box">{
   "name": "Alice",
   "age": 30,
@@ -136,7 +136,7 @@
 }</div>
         </div>
         <div>
-          <p style="color:var(--muted);font-size:.85rem;margin-bottom:.35rem"><strong>YAML ? JSON Input:</strong></p>
+          <p style="color:var(--muted);font-size:.85rem;margin-bottom:.35rem"><strong>YAML → JSON Input:</strong></p>
           <div class="example-box">name: Alice
 age: 30
 skills:
@@ -170,16 +170,16 @@ address:
       <h2>Related Tools</h2>
       <div class="split" style="gap:.75rem;margin-top:.75rem">
         <a href="json-csv" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? JSON ? CSV</h3><p style="color:var(--muted);font-size:.82rem">Convert JSON arrays to CSV spreadsheet format.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">📊 JSON ↔ CSV</h3><p style="color:var(--muted);font-size:.82rem">Convert JSON arrays to CSV spreadsheet format.</p></div>
         </a>
         <a href="xml-json" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? JSON ? XML</h3><p style="color:var(--muted);font-size:.82rem">Convert between JSON and XML formats.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">🔄 JSON ↔ XML</h3><p style="color:var(--muted);font-size:.82rem">Convert between JSON and XML formats.</p></div>
         </a>
         <a href="json-to-excel" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? JSON ? Excel</h3><p style="color:var(--muted);font-size:.82rem">Export JSON directly to .xlsx spreadsheet files.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">📗 JSON → Excel</h3><p style="color:var(--muted);font-size:.82rem">Export JSON directly to .xlsx spreadsheet files.</p></div>
         </a>
         <a href="json-formatter" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">? JSON Formatter</h3><p style="color:var(--muted);font-size:.82rem">Format and validate JSON with syntax highlighting.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">✨ JSON Formatter</h3><p style="color:var(--muted);font-size:.82rem">Format and validate JSON with syntax highlighting.</p></div>
         </a>
       </div>
     </div>

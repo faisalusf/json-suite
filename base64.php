@@ -57,7 +57,7 @@
     </form>
 
     <div class="tool-header">
-      <h1>?? Base64 Encode & Decode</h1>
+      <h1>🔐 Base64 Encode & Decode</h1>
       <p>Encode text to Base64 or decode Base64 back to readable text.</p>
     </div>
 
@@ -75,8 +75,8 @@
 
     <div class="btn-row" id="btnRow">
       <button class="btn btn-primary" onclick="doConvert()">? Convert</button>
-      <button class="btn btn-outline" onclick="doCopy()">?? Copy Result</button>
-      <button class="btn btn-outline" onclick="doSwap()">?? Swap</button>
+      <button class="btn btn-outline" onclick="doCopy()">📋 Copy Result</button>
+      <button class="btn btn-outline" onclick="doSwap()">🔄 Swap</button>
       <button class="btn btn-danger" onclick="doClear()">? Clear</button>
     </div>
 
@@ -116,16 +116,16 @@
       <h2>Related Tools</h2>
       <div class="split" style="gap:.75rem;margin-top:.75rem">
         <a href="jwt-decoder" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? JWT Decoder</h3><p style="color:var(--muted);font-size:.82rem">Decode and inspect JWT tokens.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">🔑 JWT Decoder</h3><p style="color:var(--muted);font-size:.82rem">Decode and inspect JWT tokens.</p></div>
         </a>
         <a href="json-formatter" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">? JSON Formatter</h3><p style="color:var(--muted);font-size:.82rem">Format and validate JSON.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">✨ JSON Formatter</h3><p style="color:var(--muted);font-size:.82rem">Format and validate JSON.</p></div>
         </a>
         <a href="json-to-typescript" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? JSON ? TypeScript</h3><p style="color:var(--muted);font-size:.82rem">Generate TypeScript interfaces.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">🔷 JSON → TypeScript</h3><p style="color:var(--muted);font-size:.82rem">Generate TypeScript interfaces.</p></div>
         </a>
         <a href="json-schema" class="panel tool-card" style="text-decoration:none">
-          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">?? JSON Schema</h3><p style="color:var(--muted);font-size:.82rem">Generate JSON Schema from data.</p></div>
+          <div style="padding:1rem"><h3 style="font-size:.95rem;margin-bottom:.25rem">📐 JSON Schema</h3><p style="color:var(--muted);font-size:.82rem">Generate JSON Schema from data.</p></div>
         </a>
       </div>
     </div>
