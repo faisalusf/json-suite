@@ -36,11 +36,11 @@
   .blog-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);transition:transform .2s,box-shadow .2s}
   .blog-card:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(0,0,0,.1)}
   .blog-card a{text-decoration:none;display:flex;flex-direction:column;padding:1.25rem;height:100%}
-  .blog-card h2{font-size:1rem;margin-bottom:.5rem;color:var(--text);line-height:1.4}
+  .blog-card h2{font-size:1rem;margin-top:.25rem;margin-bottom:.5rem;color:var(--text);line-height:1.4}
   .blog-card p{color:var(--muted);font-size:.85rem;margin-bottom:.5rem;flex-grow:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .blog-card .meta{color:var(--muted);font-size:.75rem;margin-bottom:.5rem}
   .blog-card .read-more{font-size:.8rem;color:var(--accent);font-weight:500}
-  .blog-card .card-badge{display:inline-block;padding:.25rem .65rem;border-radius:var(--radius);font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.65rem}
+  .blog-card .card-badge{display:inline-block;padding:.25rem .65rem;border-radius:var(--radius);font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.75rem}
   .card-badge.popular{background:linear-gradient(135deg,rgba(99,102,241,.15),rgba(139,92,246,.15));color:#4f46e5}
   .card-badge.new{background:linear-gradient(135deg,rgba(16,185,129,.15),rgba(5,150,105,.15));color:#047857}
   .card-badge.hot{background:linear-gradient(135deg,rgba(239,68,68,.15),rgba(220,38,38,.15));color:#b91c1c}
